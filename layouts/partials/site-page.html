@@ -17,9 +17,9 @@
 {{ partial "introduction.html" $page }}
 {{- else }}
 {{- if in (slice "publication" "software") .key }}
-{{ partial "contributor-note.html" $page.Site.Params.publications_note }}
+{{ partial "contributor-note.html" (dict "text" $page.Site.Params.publications_note) }}
 {{- else if eq .key "group" }}
-{{ partial "contributor-note.html" $page.Site.Params.group_note }}
+{{ partial "contributor-note.html" (dict "text" $page.Site.Params.group_note "markdown" true) }}
 {{- else if eq .key "resource" }}
 {{ partial "resource-note.html" $page }}
 {{- end }}

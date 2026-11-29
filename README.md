@@ -55,8 +55,12 @@ same contributor note from `params.publications_note` in `config.toml`.
 Group uses `params.group_note`; all three notes share the same template,
 placement, typography, theme color, and spacing above the first category.
 Optional `award` and `award_link` fields on a publication add a linked award
-label after its link icons, with a gold trophy and McGill red text (`#ED1B2F`).
-Neutral backgrounds and borders adapt to the light, dark and bubble milk tea themes.
+label after its link icons, with a gold trophy and McGill red text (`#ED1B2F`),
+enclosed in square brackets without a background or border.
+Optional `poster_link` and `podcast_link` fields add compact labelled resource
+links alongside a paper's other icons, using mascots from the site's kawaii
+icon family, at the same size and with no background or border.
+The icons and text adapt to the light, dark and bubble milk tea themes.
 Bubble milk tea is the default when no valid saved preference exists.
 All three palettes share the same font weights, with body text at 300, from `static/css/sections.css`;
 switching themes changes colors without changing text weight.
@@ -93,11 +97,16 @@ icon. Shared link icons are rendered by `layouts/partials/icon-link.html`
 from local SVGs in `assets/icons/`; they work without JavaScript and include
 accessible names and hover labels. See [icon sources](docs/icon-sources.md).
 
-The Group legend defines S (Software), P (Project), T (Talk, including posters),
-and A (Award). Member `activity` entries add numbered talk and award links with
+Group project links retain their paper icons and use descriptive short names
+(for example, ragR, Multi-Hop RAG, Agentic RAG, PUAudit and AURA), with full paper
+titles in hover labels. The Group legend pairs the matching icons with Software,
+Project, Talk (including posters), and Award. Member `activity` entries add numbered talk and award links with
 short event descriptions; their full titles appear in accessible names and hover
 labels. Keep poster presentations and financial-assistance awards explicitly
 identified. Verification sources are recorded in [student activities](docs/group-activities.md).
+Only award-winning student talks are displayed: set `award_winning = true` on
+the relevant Talk activity after verifying the award. Award activities remain
+visible; other Talk records stay in the source but are omitted from the page.
 
 Institution logos use transparent SVGs with light and dark variants. A group
 with `collapsible = true` starts collapsed; its member count is automatic.

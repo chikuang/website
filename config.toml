@@ -47,7 +47,7 @@ lastmod = [':git', 'lastmod', 'date', 'publishDate']
   subtitle= "Assistant Professor in Statistics"
   image = "image.png"
   publications_note = "* indicates students."
-  group_note = "S: Software · P: Project · T: Talk · A: Award."
+  group_note = "![](/images/software-coder.svg?v=2) Software · ![](/images/paper-note.svg) Project · ![](/images/talk-microphone.svg) Talk · ![](/images/award-medal.svg) Award."
   resources_note = "⚠️ Disclaimer: The views and opinions expressed in these resources are my own and do not represent the official views or positions of any university, institution, or for-profit organization."
   interests = """My research interests include, but are not limited to:
 
@@ -173,6 +173,7 @@ authors = "*Muhammad Aimal Rehman & **Chi-Kuang Yeh**"
 dest = "Preprint"
 code_link = "https://github.com/aimalrehman92/conformal-rag-agentic"
 arxiv_link = "https://arxiv.org/abs/2610.34872"
+RG_link = "https://www.researchgate.net/publication/416920636_Adaptive_Retrieval_Selective_Answers_Evaluating_Conformal_Factuality_in_Agentic_RAG"
 
 [[params.publications.paper]]
 name = "Conformal factuality control for multi-hop retrieval-augmented generation"
@@ -180,6 +181,7 @@ authors = "*Muhammad Aimal Rehman & **Chi-Kuang Yeh**"
 dest = "Preprint"
 code_link = "https://github.com/aimalrehman92/conformal-rag"
 arxiv_link = "https://arxiv.org/abs/2609.38222"
+podcast_link = "https://www.youtube.com/watch?v=XfXFVDekOiI"
 submission_key = "aimal:multi-hop-rag"
 award = "Student Poster Honourable Mention — Georgia Statistics Day 2026"
 award_link = "https://www.isye.gatech.edu/events/calendar/day/2026/10/05/13379"
@@ -257,6 +259,7 @@ name = "Severity-controlled prediction sets for medication recommendation"
 authors = "Yu Gu, Zijun Yu, **Chi-Kuang Yeh**, Xinyu Wang & Ziyang Song"
 dest = "NeurIPS 2026"
 just_link = "https://neurips.cc/virtual/2026/loc/atlanta/poster/148292"
+poster_link = "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/148292.png?t=1795964937.4907393"
 
 [[params.publications]]
 year = "2025"
@@ -511,7 +514,7 @@ name = "Zilong Zhang"
 scholar_link = "https://scholar.google.com/citations?user=f4NVbcUAAAAJ&hl=en"
 last_name = "Zhang"
 position = "Machine Learning and Data Science"
-description = "Zilong is working on LLM auditing problems and GNN on biomedical inspired problems, see [[![Project](/images/paper-note.svg) P1]](https://arxiv.org/abs/2606.19057 \"Project 1\"), [[![Project](/images/paper-note.svg) P2]](https://arxiv.org/abs/2606.19714 \"Project 2\")"
+description = "Zilong is working on LLM auditing problems and GNN on biomedical inspired problems, see [[![Project](/images/paper-note.svg) PUAudit]](https://arxiv.org/abs/2606.19057 \"Quantifying and auditing LLM evaluation via positive–unlabeled learning\"), [[![Project](/images/paper-note.svg) AURA]](https://arxiv.org/abs/2606.19714 \"AURA: adaptive uncertainty-aware refinement for LLM-as-a-judge auditing\")"
 email = ""
 link = "https://zilong7832.github.io/"
 github_link = "https://github.com/zilong7832"
@@ -543,13 +546,14 @@ name = "Muhammad Aimal Rehman"
 scholar_link = "https://scholar.google.com/citations?hl=en&user=dCnZvNkAAAAJ"
 last_name = "Rehman"
 position = "Applied Statistics"
-description = "Aimal is working on uncertainty quantification for retrieval-augmented generation (RAG), including conformal factuality control for multi-hop and agentic RAG, see [[![Project](/images/paper-note.svg) P1]](https://arxiv.org/abs/2604.23515 \"Project 1\"), [[![Project](/images/paper-note.svg) P2]](https://arxiv.org/abs/2609.38222 \"Project 2\"), [[![Project](/images/paper-note.svg) P3]](https://arxiv.org/abs/2610.34872 \"Project 3\"), [[![Software](/images/software-coder.svg?v=2) S1]](https://cran.r-project.org/web/packages/ragR/index.html \"Software 1\")"
+description = "Aimal is working on uncertainty quantification for retrieval-augmented generation (RAG), including conformal factuality control for multi-hop and agentic RAG, see [[![Project](/images/paper-note.svg) ragR]](https://arxiv.org/abs/2604.23515 \"ragR: Retrieval-Augmented Generation and RAG assessment in R\"), [[![Project](/images/paper-note.svg) Multi-Hop RAG]](https://arxiv.org/abs/2609.38222 \"Conformal factuality control for multi-hop retrieval-augmented generation\"), [[![Project](/images/paper-note.svg) Agentic RAG]](https://arxiv.org/abs/2610.34872 \"Adaptive retrieval, selective answers: evaluating conformal factuality in agentic RAG\"), [[![Software](/images/software-coder.svg?v=2) S1]](https://cran.r-project.org/web/packages/ragR/index.html \"Software 1\")"
 link = "https://www.linkedin.com/in/aimalrehman/"
 github_link = "https://github.com/aimalrehman92/"
 [[params.group.member.activity]]
 kind = "T"
 number = 1
 title = "Conformal prediction for reliable standard and advanced retrieval-augmented generation"
+award_winning = true
 detail = "Georgia Statistics Day 2026 · Poster · Oct 5"
 url = "https://sites.gatech.edu/gsd2026/schedule/"
 [[params.group.member.activity]]
@@ -563,8 +567,14 @@ url = "https://mathstat.gsu.edu/2026/10/23/ms-thesis-student-muhammad-aimal-rehm
 name = "Seoyoung Kim"
 last_name = "Kim"
 position = "Applied Statistics"
-description = "Seoyoung is working on human annotation and retrieval-augmented generation (RAG), see [[![Project](/images/paper-note.svg) P1]](https://arxiv.org/abs/2604.23515 \"ragR preprint\"), [[![Software](/images/software-coder.svg?v=2) S1]](https://cran.r-project.org/web/packages/ragR/index.html \"ragR software\")"
+description = "Seoyoung is working on human annotation and retrieval-augmented generation (RAG), see [[![Project](/images/paper-note.svg) ragR]](https://arxiv.org/abs/2604.23515 \"ragR: Retrieval-Augmented Generation and RAG assessment in R\"), [[![Software](/images/software-coder.svg?v=2) S1]](https://cran.r-project.org/web/packages/ragR/index.html \"ragR software\")"
 link = "https://www.linkedin.com/in/seoyoung-kim-1711ba409/"
+
+[[params.group.member]]
+name = "Zhe Zhong"
+last_name = "Zhong"
+scholar_link = "https://scholar.google.com/citations?user=-qINShAAAAAJ&hl=en"
+link = "https://www.linkedin.com/in/zhe-zhong-114045363/"
 
 
 [[params.group]]
@@ -592,7 +602,7 @@ collapsible = true
 name = "Zhili Lu  (2026)"
 last_name = "Lu"
 position = "Applied Statistics"
-description = "Zhili worked on Retrieval-Augmented Generation (RAG) problems, see [[![Project](/images/paper-note.svg) P1]](https://arxiv.org/abs/2604.23515 \"Project 1\"), [[![Software](/images/software-coder.svg?v=2) S1]](https://cran.r-project.org/web/packages/ragR/index.html \"Software 1\")"
+description = "Zhili worked on Retrieval-Augmented Generation (RAG) problems, see [[![Project](/images/paper-note.svg) ragR]](https://arxiv.org/abs/2604.23515 \"ragR: Retrieval-Augmented Generation and RAG assessment in R\"), [[![Software](/images/software-coder.svg?v=2) S1]](https://cran.r-project.org/web/packages/ragR/index.html \"Software 1\")"
 link = "https://www.linkedin.com/in/zhili-lu-233a98351/"
 
 [[params.group.member]]

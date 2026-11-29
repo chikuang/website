@@ -1,1 +1,1 @@
-{{- with . }}<p class="contributor-note"><em>{{ . }}</em></p>{{ end -}}
+{{- with .text }}<p class="contributor-note"><em>{{ if $.markdown }}{{ . | markdownify }}{{ else }}{{ . }}{{ end }}</em></p>{{ end -}}

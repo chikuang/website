@@ -34,18 +34,20 @@
 				<div class="entry-meta">
 {{ end }}
 {{- end -}}
-{{- if or ($publication.code_link) ($publication.arxiv_link) ($publication.pdf_link) ($publication.RG_link) ($publication.just_link) ($publication.software_link) -}}
-					<span class="entry-links">{{ with $publication.code_link }}{{ partial "icon-link.html" (dict "url" . "kind" "code" "label" "Code" "context" $publication.name) }}{{ end }}{{ with $publication.pdf_link }}{{ partial "icon-link.html" (dict "url" . "kind" "pdf" "label" "PDF" "context" $publication.name) }}{{ end }}{{ with $publication.software_link }}{{ partial "icon-link.html" (dict "url" . "kind" "software" "label" "Software" "context" $publication.name) }}{{ end }}{{ with $publication.just_link }}{{ partial "icon-link.html" (dict "url" . "kind" "website" "label" "Paper website" "context" $publication.name) }}{{ end }}{{ with $publication.arxiv_link }}{{ partial "icon-link.html" (dict "url" . "kind" "arxiv" "label" "arXiv" "context" $publication.name) }}{{ end }}{{ with $publication.RG_link }}{{ partial "icon-link.html" (dict "url" . "kind" "researchgate" "label" "ResearchGate" "context" $publication.name) }}{{ end }}</span>
+{{- if or ($publication.code_link) ($publication.arxiv_link) ($publication.pdf_link) ($publication.RG_link) ($publication.just_link) ($publication.software_link) ($publication.poster_link) ($publication.podcast_link) -}}
+					<span class="entry-links">{{ with $publication.code_link }}{{ partial "icon-link.html" (dict "url" . "kind" "code" "label" "Code" "context" $publication.name) }}{{ end }}{{ with $publication.pdf_link }}{{ partial "icon-link.html" (dict "url" . "kind" "pdf" "label" "PDF" "context" $publication.name) }}{{ end }}{{ with $publication.software_link }}{{ partial "icon-link.html" (dict "url" . "kind" "software" "label" "Software" "context" $publication.name) }}{{ end }}{{ with $publication.just_link }}{{ partial "icon-link.html" (dict "url" . "kind" "website" "label" "Paper website" "context" $publication.name) }}{{ end }}{{ with $publication.arxiv_link }}{{ partial "icon-link.html" (dict "url" . "kind" "arxiv" "label" "arXiv" "context" $publication.name) }}{{ end }}{{ with $publication.RG_link }}{{ partial "icon-link.html" (dict "url" . "kind" "researchgate" "label" "ResearchGate" "context" $publication.name) }}{{ end }}{{ with $publication.poster_link }}{{ partial "publication-resource-link.html" (dict "url" . "kind" "poster" "label" "Poster" "context" $publication.name) }}{{ end }}{{ with $publication.podcast_link }}{{ partial "publication-resource-link.html" (dict "url" . "kind" "podcast" "label" "AI Podcast" "context" $publication.name) }}{{ end }}</span>
 {{- end -}}
 {{ with $publication.award }}
 				<span class="publication-award">
 					<a class="award-link" href="{{ $publication.award_link }}"{{ with $publication.award_recipient }} title="Awarded to {{ . }} for a student poster presentation" aria-label="{{ $publication.award }} — awarded to {{ . }}"{{ end }}>
+						<span aria-hidden="true">[</span>
 {{ if eq $publication.award_type "student-poster" }}
 						<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="8" r="5"/><path d="m8.5 11.6-2 10.4 5.5-3 5.5 3-2-10.4"/></svg>
 {{ else }}
 						<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8 3h8v7a4 4 0 0 1-8 0V3Z"/><path d="M8 5H4v3a4 4 0 0 0 4 4m8-7h4v3a4 4 0 0 1-4 4m-4 2v5m-4 2h8m-6-2h4"/></svg>
 {{ end }}
 						<span>{{ . }}</span>
+						<span aria-hidden="true">]</span>
 					</a>
 				</span>
 {{ end }}

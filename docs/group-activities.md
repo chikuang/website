@@ -1,9 +1,14 @@
 # Student activity sources
 
 Checked November 5, 2026. Group activities are maintained in `config.toml`;
-the member's existing P/S numbering and links are preserved. T includes oral
+project short names and existing software links are preserved. T includes oral
 talks and poster presentations, with the presentation type stated in the display.
 Number each activity type separately for each member.
+
+Display preference updated November 29, 2026: only award-winning presentations
+appear as Talk links. Aimal's Georgia Statistics Day poster is marked
+`award_winning = true`; other Talk records below are retained for provenance but
+are omitted from Group. All Award activities remain visible.
 
 | Member | Activity | Evidence |
 | --- | --- | --- |
