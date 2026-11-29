@@ -23,7 +23,7 @@ cycles, student-only awards, and calls requiring an unmet earlier application
 stage are excluded. Amazon's Fall 2026 tracks are grouped because a PI can
 submit one proposal per call period. Eligibility still depends on each call.
 
-The November 22 review preserves all four closed Amazon Fall 2026 tracks and
+The November 29 review preserves all four closed Amazon Fall 2026 tracks and
 previously closed rounds in the catalogues with their original dates. Microsoft
 AIEI extended its deadline from November 30 to December 31 at 6 pm Pacific.
 Expired dates are excluded from this widget, and saved proposal dates in either
@@ -48,8 +48,12 @@ arrangement. Swiss AI needs a qualifying Swiss partner and is rolling. Student
 awards, OLCF/Neocortex rolling compute and monthly/quarterly review batches are
 excluded from this faculty widget. NSF Future CoRe uses review targets rather than
 hard deadlines. CloudBank ACCESS and NIH Cloud Lab are ongoing services;
-Nebius PhD fellowship has conflicting official dates, and NSTC–DAAD summer
-research is student-only. These additions are also excluded.
+Nebius PhD fellowship now confirms January 15 but remains student-only, as does
+NSTC–DAAD summer research. IBM Goldstine is for eligible recent PhDs; Simons
+Scientific Software requires a newly created faculty position. Both are excluded.
+The separately announced 2027 AI Datasets and AI Infrastructure Hubs records
+preserve their closed 2026 rounds; neither displaces the nearer widget dates.
+NSERC Alliance International closed November 25 and has no announced 2027 date.
 
 For each record:
 
