@@ -257,7 +257,7 @@ year = "2026"
 [[params.publications.paper]]
 name = "Severity-controlled prediction sets for medication recommendation"
 authors = "Yu Gu, Zijun Yu, **Chi-Kuang Yeh**, Xinyu Wang & Ziyang Song"
-dest = "NeurIPS 2026"
+dest = "Conference on Neural Information Processing Systems (NeurIPS)"
 just_link = "https://neurips.cc/virtual/2026/loc/atlanta/poster/148292"
 poster_link = "https://neurips.cc/media/PosterPDFs/NeurIPS%202026/148292.png?t=1795964937.4907393"
 
