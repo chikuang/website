@@ -537,7 +537,7 @@ year = "Master Student"
 [[params.group.member]]
 name = "Silas Bambil"
 last_name = "Bambil"
-position = "Applied Statistics"
+position = "Mathematics"
 description = "Silas is working on extreme-value modelling and tail-risk diagnostics for fire losses."
 link = "https://www.linkedin.com/in/silas-bambil"
 
