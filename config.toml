@@ -550,13 +550,6 @@ description = "Aimal is working on uncertainty quantification for retrieval-augm
 link = "https://www.linkedin.com/in/aimalrehman/"
 github_link = "https://github.com/aimalrehman92/"
 [[params.group.member.activity]]
-kind = "T"
-number = 1
-title = "Conformal prediction for reliable standard and advanced retrieval-augmented generation"
-award_winning = true
-detail = "Georgia Statistics Day 2026 · Poster · Oct 5"
-url = "https://sites.gatech.edu/gsd2026/schedule/"
-[[params.group.member.activity]]
 kind = "A"
 number = 1
 title = "Honourable Mention in the student poster competition for conformal factuality control for multi-hop retrieval-augmented generation"
@@ -573,6 +566,7 @@ link = "https://www.linkedin.com/in/seoyoung-kim-1711ba409/"
 [[params.group.member]]
 name = "Zhe Zhong"
 last_name = "Zhong"
+position = "TBA"
 scholar_link = "https://scholar.google.com/citations?user=-qINShAAAAAJ&hl=en"
 link = "https://www.linkedin.com/in/zhe-zhong-114045363/"
 

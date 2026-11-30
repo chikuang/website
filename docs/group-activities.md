@@ -6,9 +6,10 @@ talks and poster presentations, with the presentation type stated in the display
 Number each activity type separately for each member.
 
 Display preference updated November 29, 2026: only award-winning presentations
-appear as Talk links. Aimal's Georgia Statistics Day poster is marked
-`award_winning = true`; other Talk records below are retained for provenance but
-are omitted from Group. All Award activities remain visible.
+appear as Talk links. Aimal's Georgia Statistics Day poster is represented only
+by its Award entry, with the duplicate T1 presentation removed at the user's
+request. Talk records below are retained for provenance; none are currently
+displayed in Group. All Award activities remain visible.
 
 | Member | Activity | Evidence |
 | --- | --- | --- |
