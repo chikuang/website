@@ -566,7 +566,8 @@ link = "https://www.linkedin.com/in/seoyoung-kim-1711ba409/"
 [[params.group.member]]
 name = "Zhe Zhong"
 last_name = "Zhong"
-position = "TBA"
+position = "Applied Statistics"
+description = "Research topic: TBA."
 scholar_link = "https://scholar.google.com/citations?user=-qINShAAAAAJ&hl=en"
 link = "https://www.linkedin.com/in/zhe-zhong-114045363/"
 
