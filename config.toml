@@ -538,7 +538,7 @@ year = "Master Student"
 name = "Silas Bambil"
 last_name = "Bambil"
 position = "Applied Statistics"
-description = "Silas is working on tail-risk diagnostics for fire losses. Current manuscript: *Tail Model Diagnostics Using Expected Shortfall and Bounded Loss Layers with an Application to Fire Losses*."
+description = "Silas is working on extreme-value modelling and tail-risk diagnostics for fire losses."
 link = "https://www.linkedin.com/in/silas-bambil"
 
 [[params.group.member]]
@@ -553,21 +553,21 @@ github_link = "https://github.com/KalenJinnah?tab=repositories"
 name = "Prakash Karki"
 last_name = "Karki"
 position = "Applied Statistics"
-description = "Prakash is working on tail-risk diagnostics for fire losses. Current manuscript: *Tail Model Diagnostics Using Expected Shortfall and Bounded Loss Layers with an Application to Fire Losses*."
+description = "Prakash is working on extreme-value modelling and tail-risk diagnostics for fire losses."
 link = "https://www.linkedin.com/in/prakash-karki-83b4921a4"
 
 [[params.group.member]]
 name = "Shudeshna Nandy"
 last_name = "Nandy"
 position = "Applied Statistics"
-description = "Shudeshna is working on tail-risk diagnostics for fire losses. Current manuscript: *Tail Model Diagnostics Using Expected Shortfall and Bounded Loss Layers with an Application to Fire Losses*."
+description = "Shudeshna is working on extreme-value modelling and tail-risk diagnostics for fire losses."
 link = "https://www.linkedin.com/in/shudeshnanandy"
 
 [[params.group.member]]
 name = "Muhammad Aimal Rehman"
 scholar_link = "https://scholar.google.com/citations?hl=en&user=dCnZvNkAAAAJ"
 last_name = "Rehman"
-position = "Applied Statistics"
+position = "Applied Statistics (Thesis track)"
 description = "Aimal is working on uncertainty quantification for retrieval-augmented generation (RAG), including conformal factuality control for multi-hop and agentic RAG, see [[![Project](/images/paper-note.svg) ragR]](https://arxiv.org/abs/2604.23515 \"ragR: Retrieval-Augmented Generation and RAG assessment in R\"), [[![Project](/images/paper-note.svg) Multi-Hop RAG]](https://arxiv.org/abs/2609.38222 \"Conformal factuality control for multi-hop retrieval-augmented generation\"), [[![Project](/images/paper-note.svg) Agentic RAG]](https://arxiv.org/abs/2610.34872 \"Adaptive retrieval, selective answers: evaluating conformal factuality in agentic RAG\"), [[![Software](/images/software-coder.svg?v=2) S1]](https://cran.r-project.org/web/packages/ragR/index.html \"Software 1\")"
 link = "https://www.linkedin.com/in/aimalrehman/"
 github_link = "https://github.com/aimalrehman92/"
