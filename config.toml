@@ -535,12 +535,34 @@ url = "https://zilong7832.github.io/"
 [[params.group]]
 year = "Master Student"
 [[params.group.member]]
+name = "Silas Bambil"
+last_name = "Bambil"
+position = "Applied Statistics"
+description = "Silas is working on tail-risk diagnostics for fire losses. Current manuscript: *Tail Model Diagnostics Using Expected Shortfall and Bounded Loss Layers with an Application to Fire Losses*."
+link = "https://www.linkedin.com/in/silas-bambil"
+
+[[params.group.member]]
 name = "Kalen Jinnah"
 last_name = "Jinnah"
 position = "Applied Statistics"
 description = "Kalen is working on optimal design problems"
 link = "https://www.linkedin.com/in/kalen-jinnah-9b0b50b2/?trk=public_profile_browsemap"
 github_link = "https://github.com/KalenJinnah?tab=repositories"
+
+[[params.group.member]]
+name = "Prakash Karki"
+last_name = "Karki"
+position = "Applied Statistics"
+description = "Prakash is working on tail-risk diagnostics for fire losses. Current manuscript: *Tail Model Diagnostics Using Expected Shortfall and Bounded Loss Layers with an Application to Fire Losses*."
+link = "https://www.linkedin.com/in/prakash-karki-83b4921a4"
+
+[[params.group.member]]
+name = "Shudeshna Nandy"
+last_name = "Nandy"
+position = "Applied Statistics"
+description = "Shudeshna is working on tail-risk diagnostics for fire losses. Current manuscript: *Tail Model Diagnostics Using Expected Shortfall and Bounded Loss Layers with an Application to Fire Losses*."
+link = "https://www.linkedin.com/in/shudeshnanandy"
+
 [[params.group.member]]
 name = "Muhammad Aimal Rehman"
 scholar_link = "https://scholar.google.com/citations?hl=en&user=dCnZvNkAAAAJ"
@@ -561,7 +583,7 @@ name = "Seoyoung Kim"
 last_name = "Kim"
 position = "Applied Statistics"
 description = "Seoyoung is working on human annotation and retrieval-augmented generation (RAG), see [[![Project](/images/paper-note.svg) ragR]](https://arxiv.org/abs/2604.23515 \"ragR: Retrieval-Augmented Generation and RAG assessment in R\"), [[![Software](/images/software-coder.svg?v=2) S1]](https://cran.r-project.org/web/packages/ragR/index.html \"ragR software\")"
-link = "https://www.linkedin.com/in/seoyoung-kim-1711ba409/"
+link = "https://www.linkedin.com/in/kimsyoung/"
 
 [[params.group.member]]
 name = "Zhe Zhong"
