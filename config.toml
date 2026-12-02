@@ -616,11 +616,13 @@ year = "Past Member"
 collapsible = true
 
 [[params.group.member]]
-name = "Zhili Lu  (2026)"
+name = "Zhili Lu (2026)"
 last_name = "Lu"
 position = "Applied Statistics"
+# LinkedIn experience verified 2026-12-02; current role began November 2026.
+position_after_graduation = "Service Inventory Planning Systems Analyst | Testing at KLA"
 description = "Zhili worked on Retrieval-Augmented Generation (RAG) problems, see [[![Project](/images/paper-note.svg) ragR]](https://arxiv.org/abs/2604.23515 \"ragR: Retrieval-Augmented Generation and RAG assessment in R\"), [[![Software](/images/software-coder.svg?v=2) S1]](https://cran.r-project.org/web/packages/ragR/index.html \"Software 1\")"
-link = "https://www.linkedin.com/in/zhili-lu-233a98351/"
+link = "https://www.linkedin.com/in/delorislu/"
 
 [[params.group.member]]
 name = "Sierra Doherty (2026)"

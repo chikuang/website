@@ -18,9 +18,12 @@
 {{- $member := .member -}}
           <li>
             <div class="group-member-line"><span class="group-member">{{ with $member.link }}<a href="{{ . }}">{{ $member.name }}</a>{{ else }}{{ $member.name }}{{ end }}</span>{{ if $member.position }}, <em>{{ $member.position }}</em>{{ end }}{{ if or ($member.email) ($member.link) ($member.github_link) ($member.scholar_link) }}<span class="entry-links">{{ with $member.email }}{{ partial "icon-link.html" (dict "url" (printf "mailto:%s" .) "kind" "email" "label" "Email" "context" $member.name) }}{{ end }}{{ with $member.link }}{{ partial "icon-link.html" (dict "url" . "kind" "website" "label" "Website" "context" $member.name) }}{{ end }}{{ with $member.github_link }}{{ partial "icon-link.html" (dict "url" . "kind" "github" "label" "GitHub" "context" $member.name) }}{{ end }}{{ with $member.scholar_link }}{{ partial "icon-link.html" (dict "url" . "kind" "scholar" "label" "Google Scholar" "context" $member.name) }}{{ end }}</span>{{ end }}{{ with $member.co_supervisor }}<span class="member-supervisor">Co-supervisor: {{ with $member.co_supervisor_link }}<a href="{{ . }}">{{ $member.co_supervisor }}</a>{{ else }}{{ . }}{{ end }}</span>{{ end }}</div>
-{{- if $member.description }}
+{{- if or $member.description $member.position_after_graduation }}
             <div class="group-member-description">
-{{ $member.description | markdownify }}
+{{- with $member.position_after_graduation }}
+              <div class="group-member-placement">Position after graduation: {{ . }}</div>
+{{- end }}
+{{ with $member.description }}{{ . | markdownify }}{{ end }}
 {{- range $member.activity }}
 {{- if or (eq .kind "A") .award_winning }}
 {{- $kind := cond (eq .kind "A") "Award" "Talk" -}}
