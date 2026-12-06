@@ -54,6 +54,9 @@ spacing live in `static/css/sections.css`. Publication and Software use the
 same contributor note from `params.publications_note` in `config.toml`.
 Group uses `params.group_note`; all three notes share the same template,
 placement, typography, theme color, and spacing above the first category.
+Teaching shows every course without collapsed groups. Topic and directed-study
+courses share the first category, Topic Course. Keep the remaining
+`params.teaching` entries in reverse chronological order.
 Optional `award` and `award_link` fields on a publication add a linked award
 label after its link icons, with a gold trophy and McGill red text (`#ED1B2F`),
 enclosed in square brackets without a background or border.

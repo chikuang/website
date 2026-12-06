@@ -1,20 +1,10 @@
 <div class="section-body" id="teaching">
 {{- with $terms := .Site.Params.teaching }}
-{{- range where $terms "status" "current" }}
-  {{ partial "teaching-term.html" . }}
-{{- end }}
 {{- range where $terms "status" "topic" }}
   {{ partial "teaching-term.html" . }}
 {{- end }}
-{{- range $group := slice (dict "status" "upcoming" "label" "Upcoming") (dict "status" "past" "label" "Past") }}
-{{- with where $terms "status" $group.status }}
-  <details class="teaching-fold">
-    <summary class="section-category"><span class="teaching-fold-arrow" aria-hidden="true"></span>{{ $group.label }}</summary>
-{{- range . }}
-    {{ partial "teaching-term.html" . }}
-{{- end }}
-  </details>
-{{- end }}
+{{- range where $terms "status" "ne" "topic" }}
+  {{ partial "teaching-term.html" . }}
 {{- end }}
 {{- end }}
 </div>

@@ -423,17 +423,7 @@ software_category = "Personal"
 
 
 
-[[params.teaching]]
-year = "Direct Study"
-status = "past"
-[[params.teaching.course]]
-name = "Introduction to Cross-Validation"
-link = "https://chikuang.github.io/teaching/directstudy"
-
-[[params.teaching.course]]
-name = "Statistical Inference"
-link = "https://chikuang.github.io/teaching/stat_inference"
-
+# Topic and directed-study courses first, then terms from newest to oldest.
 [[params.teaching]]
 year = "Topic Course"
 status = "topic"
@@ -445,6 +435,14 @@ link_title = false
 [[params.teaching.course]]
 name = "Topics of Statistical Learning"
 link = "https://chikuang.github.io/teaching/statistical-learning/"
+
+[[params.teaching.course]]
+name = "Introduction to Cross-Validation"
+link = "https://chikuang.github.io/teaching/directstudy"
+
+[[params.teaching.course]]
+name = "Statistical Inference"
+link = "https://chikuang.github.io/teaching/stat_inference"
 
 [[params.teaching]]
 year = "2027 Spring (Tentative)"
