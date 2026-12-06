@@ -1,6 +1,6 @@
 {
   "timezone": "America/New_York",
-  "last_reviewed": "2026-11-29",
+  "last_reviewed": "2026-12-06",
   "categories": [
     {
       "id": "research",
@@ -66,7 +66,7 @@
       "location": "Georgia World Congress Center, Atlanta",
       "category": "research",
       "description": "Main-conference sessions and tutorials run December 9–11; workshops follow December 12–13. See the [venue information](https://neurips.cc/Conferences/2026/VenueInformation) and the [official list of 26 Atlanta workshops](https://blog.neurips.cc/2026/08/10/announcing-the-neurips-2026-workshops/). Topics include uncertainty-aware decisions, evaluation of agents, reliable clinical simulation, and biomolecular design. Sydney hosts the main meeting December 6–12, while Atlanta and Paris have their own local programs.",
-      "verified": "2026-11-29",
+      "verified": "2026-12-06",
       "deadlines": [
         {
           "label": "Early registration (AoE)",
@@ -91,7 +91,7 @@
       "location": "Georgia World Congress Center, Atlanta",
       "category": "research",
       "description": "NeurIPS Atlanta workshop. Clinical-trial simulation, treatment-effect estimation, causal inference, and uncertainty quantification using longitudinal patient data; rooms C208–C209.",
-      "verified": "2026-11-29"
+      "verified": "2026-12-06"
     },
     {
       "id": "aim-neurips-2026",
@@ -102,7 +102,7 @@
       "location": "Georgia World Congress Center, Atlanta",
       "category": "research",
       "description": "NeurIPS Atlanta workshop. AI agents that combine medical images, clinical records, and analysis tools, with an emphasis on evaluation, reliability, and human oversight. The published programme runs 9 a.m.–4:30 p.m., with invited talks, oral presentations, and a lunchtime poster session.",
-      "verified": "2026-11-29"
+      "verified": "2026-12-06"
     },
     {
       "id": "gem-2026",
@@ -113,7 +113,7 @@
       "location": "Georgia World Congress Center, Atlanta",
       "category": "research",
       "description": "NeurIPS Atlanta workshop. Generative models, active learning, and experimental validation for proteins, molecules, and nucleic acids; relevant to computational biology and drug discovery.",
-      "verified": "2026-11-29",
+      "verified": "2026-12-06",
       "deadlines": [
         {
           "label": "Camera-ready papers (11:59 p.m. AoE)",
@@ -130,7 +130,7 @@
       "location": "Georgia Tech, Atlanta",
       "category": "research",
       "description": "Hosted by the AI4Science Center, this independent workshop connects machine learning with physical-science research. It is near the NeurIPS venue but is not an official NeurIPS workshop in 2026. Virtual participation is available; NeurIPS registration is not required.",
-      "verified": "2026-11-29"
+      "verified": "2026-12-06"
     },
     {
       "id": "suddath-2027",
@@ -141,7 +141,7 @@
       "location": "Georgia Tech, Atlanta",
       "category": "research",
       "description": "Experimental, computational, and AI approaches to predictive biomedical models, drug development, and toxicity assessment. Venue: Petit Biotechnology Building, Suddath Seminar Room 1128.",
-      "verified": "2026-11-29"
+      "verified": "2026-12-06"
     },
     {
       "id": "aphl-2027",
@@ -152,7 +152,7 @@
       "location": "Hyatt Regency Atlanta",
       "category": "research",
       "description": "An applied public-health laboratory conference with tracks on pathogen genomics, infectious-disease outbreaks, and surveillance. The March 15 Advanced Molecular Detection workshop covers metagenomic sequencing, bioinformatics workflows, and genomic epidemiology.",
-      "verified": "2026-11-29",
+      "verified": "2026-12-06",
       "deadlines": [
         {
           "label": "Abstracts (extended)",
@@ -181,7 +181,7 @@
       "location": "Hilton Atlanta",
       "category": "research",
       "description": "Includes data-driven and AI-informed dynamical systems, stochastic dynamics, and scientific applications. The travel-support deadline follows SIAM’s [dedicated travel-award page](https://www.siam.org/conferences-events/conference-support/travel-and-registration-support/).",
-      "verified": "2026-11-29",
+      "verified": "2026-12-06",
       "deadlines": [
         {
           "label": "Minisymposium proposals",
@@ -225,7 +225,7 @@
       "location": "Hyatt Regency Atlanta",
       "category": "research",
       "description": "Part of FCRC. Theory of computation, including a day on theoretical computer science and AI.",
-      "verified": "2026-11-29",
+      "verified": "2026-12-06",
       "deadlines": [
         {
           "label": "Paper submissions (11:59 p.m. AoE)",
@@ -250,7 +250,7 @@
       "location": "Hyatt Regency Atlanta",
       "category": "research",
       "description": "Part of FCRC. Measurement, statistical modelling, and performance analysis of computing systems. Winter submissions now have a reciprocal-reviewing requirement: nominate an eligible senior co-author unless an exemption applies. See the [full policy and exceptions](https://www.sigmetrics.org/sigmetrics2027/pages/cfp.html).",
-      "verified": "2026-11-29",
+      "verified": "2026-12-06",
       "deadlines": [
         {
           "label": "Workshop proposals (11:59 p.m. AoE)",
@@ -279,7 +279,7 @@
       "location": "Hyatt Regency Atlanta",
       "category": "research",
       "description": "Part of FCRC. Simulation methods and systems for modeling complex processes.",
-      "verified": "2026-11-29",
+      "verified": "2026-12-06",
       "deadlines": [
         {
           "label": "First-call paper submissions (extended from October 30; AoE)",
@@ -342,8 +342,8 @@
       "end": "2027-03-06",
       "location": "Hyatt Regency Atlanta",
       "category": "student",
-      "description": "A national STEM student research conference with presentations, mentoring, and career-development workshops. Student abstract and travel-award applications have closed. See the [organizer’s registration information](https://emerging-researchers.org/) for participation categories and the December registration deadline.",
-      "verified": "2026-11-29",
+      "description": "A national STEM student research conference with presentations, mentoring, and career-development workshops. Student abstract and travel-award applications have closed; general and exhibitor registration closed December 4. See the [organizer’s information](https://emerging-researchers.org/) for participation details.",
+      "verified": "2026-12-06",
       "deadlines": [
         {
           "label": "General and exhibitor registration (11:59 p.m. Eastern)",
@@ -354,13 +354,13 @@
     {
       "id": "uga-datafest-2027",
       "title": "ASA DataFest at UGA",
-      "url": "https://www.stat.uga.edu/events/all",
+      "url": "https://www.stat.uga.edu/events/content/2026/asa-datafest-2027",
       "start": "2027-04-09",
       "end": "2027-04-11",
       "location": "University of Georgia, Athens",
       "category": "student",
       "description": "A student data-analysis competition; consult the departmental calendar for participation and venue details.",
-      "verified": "2026-11-29"
+      "verified": "2026-12-06"
     },
     {
       "id": "atlanta-ai-week-2027",
@@ -371,7 +371,7 @@
       "location": "Atlanta; venue to be announced",
       "category": "industry",
       "description": "Community Day on April 20 is followed by the AI Leadership Summit and AI for Business Summit. The updated programme includes a signature track on AI in fintech and payments, alongside AI agents, governance, and practical business applications. The Startup and Innovation Showcase invites founders to pitch to potential customers, partners, and investors. Individual venues are still to be announced.",
-      "verified": "2026-11-29",
+      "verified": "2026-12-06",
       "deadlines": [
         {
           "label": "Startup showcase pitch applications",
@@ -662,7 +662,7 @@
       "location": "University of Georgia, Athens; Brooks Hall, Room 145",
       "category": "seminar",
       "description": "4–5 p.m. Statistics departmental research talk. Consult the [department calendar](https://www.stat.uga.edu/events/all) for the latest room and talk details.",
-      "verified": "2026-11-29"
+      "verified": "2026-12-06"
     },
     {
       "id": "gatech-ravishankar-imaging-2026",
@@ -932,7 +932,7 @@
       "location": "Georgia Tech, Atlanta; local opening session in Pettit 102A&B; hybrid participation",
       "category": "research",
       "description": "A three-day international hackathon on AI for microscopy, imaging, spectroscopy, and experimental automation. The [Georgia Tech announcement](https://calendar.gatech.edu/event/2026/12/15/machine-learning-microscopy-3) lists its December 15 local session from 8 a.m.–3 p.m.; consult the local host for the remaining on-site schedule. The global program runs through December 17. Participation is free and open to students, researchers, and industry participants.",
-      "verified": "2026-11-29",
+      "verified": "2026-12-06",
       "deadlines": [
         {
           "label": "In-person registration",
@@ -1107,7 +1107,7 @@
       "location": "University of Georgia; venue and attendance format to be announced",
       "category": "seminar",
       "description": "3–4 p.m. Statistical Consulting Center seminar on causal inference in observational studies. The organizer has confirmed the speaker and time; further details are to be announced.",
-      "verified": "2026-11-29"
+      "verified": "2026-12-06"
     },
     {
       "id": "gatech-muralikrishnna-causal-2026",
@@ -1217,7 +1217,7 @@
       "location": "Emory University, Atlanta; venue and attendance format to be announced",
       "category": "seminar",
       "description": "Part of the 2026–2027 lecture series. Philip Resnik (University of Maryland) discusses discovering and using constructs in natural language processing for mental health. The department has announced the date and topic; time and room details are not yet listed.",
-      "verified": "2026-11-29"
+      "verified": "2026-12-06"
     },
     {
       "id": "emory-alex-tolbert-2027",
@@ -1228,18 +1228,18 @@
       "location": "Emory University, Atlanta; venue and attendance format to be announced",
       "category": "seminar",
       "description": "A Happy Hour Talk in the 2026–2027 departmental series on assessing whether artificial companions act in users’ interests. The department has announced the speaker, topic, and date; time and room details are not yet listed.",
-      "verified": "2026-11-29"
+      "verified": "2026-12-06"
     },
     {
       "id": "uga-clemson-colloquium-2027",
-      "title": "UGA/Clemson Joint Statistics Colloquium",
+      "title": "UGA/Clemson Joint Statistics Colloquium — Xihong Lin",
       "url": "https://www.stat.uga.edu/events/content/2026/ugaclemson-joint-colloquium-2027",
-      "start": "2027-04-24",
-      "end": "2027-04-24",
-      "location": "UGA/Clemson joint event; host venue to be announced",
-      "category": "research",
-      "description": "The UGA Statistics calendar lists this joint colloquium as an all-day event. Speaker, programme, venue, and attendance details are still to be announced; consult the organizer before making travel plans.",
-      "verified": "2026-11-29"
+      "start": "2027-03-24",
+      "end": "2027-03-24",
+      "location": "Clemson University, Clemson, South Carolina; room to be announced",
+      "category": "elsewhere",
+      "description": "4–6 p.m. The organizer has replaced the earlier April 24 listing with March 24 and announced Xihong Lin as the speaker. This joint regional statistics event is hosted at Clemson; the talk topic, room, and attendance details are still to be announced.",
+      "verified": "2026-12-06"
     },
     {
       "id": "gatech-robotics-industry-2026",
@@ -1295,7 +1295,7 @@
       "location": "Georgia Tech, Atlanta; Skiles 006 and online",
       "category": "seminar",
       "description": "11–11:50 a.m. Joe Jackson (University of Chicago) studies an online optimisation problem in which Gaussian vectors arrive sequentially, connecting its limiting behaviour to mean-field stochastic control. The announcement includes a Zoom link.",
-      "verified": "2026-11-29"
+      "verified": "2026-12-06"
     },
     {
       "id": "gatech-youngsoo-choi-2026",
@@ -1306,7 +1306,7 @@
       "location": "Georgia Tech, Atlanta; Skiles 005 and online",
       "category": "seminar",
       "description": "2–2:50 p.m. Youngsoo Choi (Lawrence Livermore National Laboratory) explains how scientific machine learning can reuse information from small simulations to build larger engineering models, supporting design exploration and digital twins. The announcement includes a Zoom link.",
-      "verified": "2026-11-29"
+      "verified": "2026-12-06"
     },
     {
       "id": "gatech-vadim-indelman-2026",
@@ -1317,7 +1317,7 @@
       "location": "Georgia Tech, Atlanta; Klaus Classroom 1443",
       "category": "seminar",
       "description": "12:15–1:15 p.m. Vadim Indelman (Technion) presents methods for online decision-making with incomplete observations. The talk covers adaptive simplification of partially observable Markov decision processes, performance guarantees, and risk-aware planning for autonomous systems.",
-      "verified": "2026-11-29"
+      "verified": "2026-12-06"
     },
     {
       "id": "ai-ready-georgia-townhall-2026",
@@ -1328,7 +1328,7 @@
       "location": "Online; hosted by Enterprise Technology Association for the Georgia AI community",
       "category": "industry",
       "description": "11 a.m. Eastern. A free online discussion of AI skills and adoption in Georgia, with a preview of Atlanta AI Week 2027. The wider Town Hall Day programme also offers AI training sessions from 1–5 p.m. Eastern. Registration details are available in the organizer’s announcement.",
-      "verified": "2026-11-29"
+      "verified": "2026-12-06"
     },
     {
       "id": "emory-rstudio-public-health-2026",
@@ -1339,7 +1339,95 @@
       "location": "Online; Emory Rollins School of Public Health, Atlanta",
       "category": "research",
       "description": "10 a.m.–6 p.m. Eastern each day. Two separately listed training levels cover basic-to-intermediate R skills and intermediate-to-advanced statistical analysis. Topics include data preparation, visualisation, reproducible reports, and regression with public-health datasets. Consult the organizer for course selection and registration arrangements.",
-      "verified": "2026-11-29"
+      "verified": "2026-12-06"
+    },
+    {
+      "id": "gatech-responsible-ai-summit-2026",
+      "title": "Georgia Tech Summit on Responsible Computing, AI, and Society",
+      "url": "https://calendar.gatech.edu/event/2026/12/07/2026-summit-responsible-computing-ai-and-society",
+      "start": "2026-12-07",
+      "end": "2026-12-07",
+      "location": "Historic Academy of Medicine, Atlanta",
+      "category": "research",
+      "description": "An all-day research summit on responsible computing and AI, covering health, sustainability, education, human-centred systems, and technology policy. The official announcement links to registration.",
+      "verified": "2026-12-06"
+    },
+    {
+      "id": "gatech-caphi-healthcare-2026",
+      "title": "Georgia Tech CAPHI Connect: Building Better Healthcare Systems",
+      "url": "https://calendar.gatech.edu/event/2026/12/07/caphi-connect-webinar-series-building-better-healthcare-systems",
+      "start": "2026-12-07",
+      "end": "2026-12-07",
+      "location": "Online; Georgia Tech, Atlanta",
+      "category": "seminar",
+      "description": "2:30–3:30 p.m. Eastern. Cici McNamara, Tiffany Johnson James, and Dima Nazzal discuss healthcare access, staffing, and operations. The webinar connects health economics and organisational research with modelling and analytics for hospital scheduling and vaccine access.",
+      "verified": "2026-12-06"
+    },
+    {
+      "id": "gatech-shi-chen-job-talk-2026",
+      "title": "Georgia Tech: Shi Chen — A Mathematical View of Transformers: Dynamics and the Long-Context Regime",
+      "url": "https://math.gatech.edu/seminars-colloquia/series/job-candidate-talk/shi-chen-20261209",
+      "start": "2026-12-09",
+      "end": "2026-12-09",
+      "location": "Georgia Tech, Atlanta; Skiles 005 and online",
+      "category": "seminar",
+      "description": "11–11:50 a.m. Shi Chen (MIT) studies transformer dynamics, in-context learning, and attention selectivity using probability, mean-field models, and extreme-value theory. This December job-candidate talk is a separate listing from the November applied mathematics seminar; a Zoom link is provided.",
+      "verified": "2026-12-06"
+    },
+    {
+      "id": "gatech-giuseppe-tenaglia-2026",
+      "title": "Georgia Tech: Giuseppe Tenaglia — Abundance of Typical Horseshoes for the Random Standard Map",
+      "url": "https://math.gatech.edu/seminars-colloquia/series/cdsns-colloquium/giuseppe-tenaglia-20261210",
+      "start": "2026-12-10",
+      "end": "2026-12-10",
+      "location": "Georgia Tech, Atlanta; Skiles 005",
+      "category": "seminar",
+      "description": "3–3:50 p.m. Giuseppe Tenaglia (Imperial College London) discusses random dynamical systems, statistical properties of trajectories, exponential mixing, and large-deviation estimates.",
+      "verified": "2026-12-06"
+    },
+    {
+      "id": "ksu-hmi-hackathon-2027",
+      "title": "KSU HMI Hackathon — Coding Today for the Health of Tomorrow",
+      "url": "https://campus.kennesaw.edu/colleges-departments/coles/events/hmi-hackathon/",
+      "start": "2027-02-18",
+      "end": "2027-02-19",
+      "location": "KSU Center, Room 400, Kennesaw",
+      "category": "student",
+      "description": "An optional working and mentorship session runs February 18, 1–3 p.m.; the healthcare AI competition is February 19. Undergraduate and graduate students from Georgia institutions can join in teams of three or four or register individually. Projects address patient outcomes, healthcare operations, and health equity; prior experience is not required.",
+      "verified": "2026-12-06",
+      "deadlines": [
+        {
+          "label": "Individual registration",
+          "date": "2027-01-29"
+        },
+        {
+          "label": "Team registration",
+          "date": "2027-02-05"
+        }
+      ]
+    },
+    {
+      "id": "emory-epidemiology-rstudio-2027",
+      "title": "Emory Epidemiology in Action with Basic to Intermediate RStudio Training",
+      "url": "https://sph.emory.edu/degrees-programs/professional-development/epidemiology-training-courses-public-health-professionals",
+      "start": "2027-04-19",
+      "end": "2027-04-30",
+      "location": "Hybrid; Emory Rollins School of Public Health, Atlanta; on-site room to be announced",
+      "category": "research",
+      "description": "10 a.m.–6 p.m. Eastern. Applied epidemiology and R-based data analysis through lectures, case studies, and computer exercises. Topics include biostatistics, surveillance, study design, screening, sampling, and communicating results. Consult the organizer for the detailed teaching schedule and registration arrangements.",
+      "verified": "2026-12-06"
+    },
+    {
+      "id": "gsurc-2027",
+      "title": "Georgia State Undergraduate Research Conference (GSURC) 2027",
+      "url": "https://curci.gsu.edu/gsurc/",
+      "start": "",
+      "end": "",
+      "location": "Student Center East, Georgia State University, Atlanta",
+      "category": "student",
+      "description": "An interdisciplinary venue for undergraduate research, including statistical and data-science projects. GSU has announced the week of April 12, 2027, but has not confirmed the conference day or submission deadlines. The programme is expected in late March.",
+      "verified": "2026-12-06",
+      "date_note": "Dates to be announced (week of April 12, 2027)"
     }
   ]
 }
