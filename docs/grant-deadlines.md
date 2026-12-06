@@ -23,37 +23,48 @@ cycles, student-only awards, and calls requiring an unmet earlier application
 stage are excluded. Amazon's Fall 2026 tracks are grouped because a PI can
 submit one proposal per call period. Eligibility still depends on each call.
 
-The November 29 review preserves all four closed Amazon Fall 2026 tracks and
-previously closed rounds in the catalogues with their original dates. Microsoft
-AIEI extended its deadline from November 30 to December 31 at 6 pm Pacific.
-Expired dates are excluded from this widget, and saved proposal dates in either
-app are never changed by a catalogue refresh.
+The December 6 review preserves closed rounds and their original dates, including
+GADRC's November 30 required LOI and the December 1 Canada master's, Simons Empire
+AI and Math+AI calls. Saved proposal dates in either app are never changed by a
+catalogue refresh. Microsoft AIEI retains its extended December 31 cutoff.
 
-The next three faculty dates are Microsoft AIEI (December 31, 6 pm Pacific),
-GSU (January 13; cutoff time unpublished) and NSF MRI (January 29, 5 pm Eastern).
-MRI's January 4–29 window is explicitly announced in NSF 27-500, which removes
-organisational proposal limits and requires neither an LOI nor a preliminary
-proposal. A shared instrument, institutional operating commitment and GSU routing
-are still required; general-purpose equipment is not eligible. Microsoft needs
-a policy-relevant AI/work project and workshop commitments. NIH R21 (February 16,
-new applications) and CAREER remain queued after these dates.
+The next three faculty dates are Mozilla's required fellowship LOI (December 17,
+11:59 pm Pacific), Microsoft AIEI (December 31, 6 pm Pacific) and GSU internal
+faculty grants (January 13; cutoff time unpublished). Mozilla accepts individual
+applicants who are employed or studying; the independent track requires a
+public-interest technology project and open outputs. Confirm institutional
+outside-activity rules and conflicting in-person attendance language in its RFP
+and FAQ. The invited March full application does not replace the required LOI.
+Microsoft needs a policy-relevant AI/work project and workshop commitments.
 
-Simons Travel Support is excluded until the mathematics-department, tenure and
-other-funding restrictions are confirmed. Simons Empire AI needs a consortium
-lead; Math+AI funding needs an eligible established institute. GADRC's November
-30 LOI is catalogued separately but GSU participation remains unconfirmed; its
-January 10 invited full application cannot replace the required LOI stage.
-NSTC recruitment requires a Taiwan host and a substantial approved leave
-arrangement. Swiss AI needs a qualifying Swiss partner and is rolling. Student
-awards, OLCF/Neocortex rolling compute and monthly/quarterly review batches are
-excluded from this faculty widget. NSF Future CoRe uses review targets rather than
-hard deadlines. CloudBank ACCESS and NIH Cloud Lab are ongoing services;
-Nebius PhD fellowship now confirms January 15 but remains student-only, as does
-NSTC–DAAD summer research. IBM Goldstine is for eligible recent PhDs; Simons
-Scientific Software requires a newly created faculty position. Both are excluded.
-The separately announced 2027 AI Datasets and AI Infrastructure Hubs records
-preserve their closed 2026 rounds; neither displaces the nearer widget dates.
-NSERC Alliance International closed November 25 and has no announced 2027 date.
+NSF MRI (January 29, 5 pm Eastern), NOAA CPO ML (February 9, 11:59 pm Pacific), NIH
+R21 (February 16, new applications) and CAREER remain queued. MRI's January 4–29
+window is explicitly announced in NSF 27-500, without organisational proposal
+limits or an earlier LOI. A shared instrument, institutional operating commitment
+and routing are required. NOAA expressly permits full proposals without the
+optional November LOI; Earth-system or hazard-resilience scope and institutional
+registrations still matter. GSU's internal-grants page was substantively checked
+through its official search-index text; direct access returned 403, so the full
+call and cutoff time need confirmation in InfoReady.
+
+Simons Travel Support is excluded until mathematics-department, tenure and
+other-funding restrictions are confirmed. Simons Scientific Software requires a
+newly created faculty position. GADRC's January 10 invited full application cannot
+replace its closed required LOI. NSTC recruitment requires a Taiwan host and
+substantial approved leave. Kimi's December 8 first-cohort cutoff is catalogued,
+but applicant-region eligibility and the cutoff time/zone are unconfirmed, so it
+is excluded here. OpenAI academic access and Rosalind have no fixed deadline;
+NSF–NSERC collaboration needs programme confirmation and a Canadian LOI at least
+eight weeks before the planned full submission, so none is a dated widget item.
+
+Student awards, rolling compute, and monthly/quarterly review batches are excluded.
+NSF Future CoRe uses review targets rather than hard deadlines. Nebius PhD confirms
+January 15 and one advisor letter, but degree-stage/internship differences still
+need clarification. IBM Goldstine is for eligible recent PhDs; NSTC–DAAD and the
+Canada master's route have their own student eligibility. The separately announced
+2027 AI Datasets and AI Infrastructure Hubs records preserve their closed 2026
+rounds and do not displace nearer dates. NSERC Alliance International closed
+November 25; no 2027 intake date has been announced.
 
 For each record:
 

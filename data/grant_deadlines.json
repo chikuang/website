@@ -1,7 +1,27 @@
 {
-  "reviewed": "2026-11-29",
+  "reviewed": "2026-12-06",
   "app_url": "https://chikuang.github.io/grant-radar/",
   "deadlines": [
+    {
+      "id": "mozilla-fellowship-2027",
+      "title": "Mozilla Independent Fellowship — LOI",
+      "agency": "Mozilla Foundation",
+      "date": "2026-12-17",
+      "timezone": "America/Los_Angeles",
+      "expires_at": "2026-12-18T07:59:00Z",
+      "timing": "11:59 pm Pacific · required letter of intent",
+      "note": "Individual public-interest technology fellowship; employment is allowed. Confirm open-licensing, personal-award and conflicting attendance terms.",
+      "sources": [
+        {
+          "label": "Mozilla call",
+          "url": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/"
+        },
+        {
+          "label": "Employment, eligibility and deadline FAQ",
+          "url": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/faqs/"
+        }
+      ]
+    },
     {
       "id": "microsoft-aiei-cohort4",
       "title": "Microsoft AI Economy Institute",
@@ -48,6 +68,22 @@
         {
           "label": "NSF 27-500",
           "url": "https://www.nsf.gov/funding/opportunities/mri-major-research-instrumentation-program/nsf27-500/solicitation"
+        }
+      ]
+    },
+    {
+      "id": "noaa-cpo-ml-2027",
+      "title": "NOAA Machine Learning for Earth Systems",
+      "agency": "NOAA Climate Program Office",
+      "date": "2027-02-09",
+      "timezone": "America/Los_Angeles",
+      "expires_at": "2027-02-10T07:59:00Z",
+      "timing": "11:59 pm Pacific · full proposal",
+      "note": "US institutions eligible. Earlier LOI was optional; a full application remains possible. Needs climate/hazard fit, registrations and GSU routing.",
+      "sources": [
+        {
+          "label": "Official NOAA funding opportunity",
+          "url": "https://simpler.grants.gov/opportunity/df29db0f-809b-40ad-9cbe-c7954b9e5cfd"
         }
       ]
     },
