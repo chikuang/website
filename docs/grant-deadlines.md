@@ -23,7 +23,7 @@ cycles, student-only awards, and calls requiring an unmet earlier application
 stage are excluded. Amazon's Fall 2026 tracks are grouped because a PI can
 submit one proposal per call period. Eligibility still depends on each call.
 
-The December 6 review preserves closed rounds and their original dates, including
+The December 13 review preserves closed rounds and their original dates, including
 GADRC's November 30 required LOI and the December 1 Canada master's, Simons Empire
 AI and Math+AI calls. Saved proposal dates in either app are never changed by a
 catalogue refresh. Microsoft AIEI retains its extended December 31 cutoff.
@@ -51,11 +51,15 @@ Simons Travel Support is excluded until mathematics-department, tenure and
 other-funding restrictions are confirmed. Simons Scientific Software requires a
 newly created faculty position. GADRC's January 10 invited full application cannot
 replace its closed required LOI. NSTC recruitment requires a Taiwan host and
-substantial approved leave. Kimi's December 8 first-cohort cutoff is catalogued,
-but applicant-region eligibility and the cutoff time/zone are unconfirmed, so it
-is excluded here. OpenAI academic access and Rosalind have no fixed deadline;
+substantial approved leave. Kimi's December 8 first cohort is closed; applicant-region eligibility and the
+cutoff time/zone remain unconfirmed. It is excluded here. OpenAI academic access and Rosalind have no fixed deadline;
 NSF–NSERC collaboration needs programme confirmation and a Canadian LOI at least
 eight weeks before the planned full submission, so none is a dated widget item.
+
+The December 13 catalogue review marks the G7 Mitacs AI mobility stream closed,
+records myresearchcloud’s open 2027 intake and Claude scientist-plan field capacity
+limits, and adds rolling Simons Targeted Grants and a short AMD evaluation trial.
+These have no confirmed fixed faculty deadlines and are excluded from the widget.
 
 Student awards, rolling compute, and monthly/quarterly review batches are excluded.
 NSF Future CoRe uses review targets rather than hard deadlines. Nebius PhD confirms
