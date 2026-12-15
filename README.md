@@ -74,7 +74,7 @@ Office information is configured with `params.office` and displayed in the foote
 Submission venues and review statuses are optional. Set
 `params.show_submission_venues = true` in `config.toml` to include them when
 building; the public default is `false`. Each affected paper has a
-`submission_key` matching its BibLaTeX key in the canonical Overleaf CV.
+`submission_key` matching its entry in the private website data.
 The records live in the ignored, local-only `data/submission_venues_private.json`:
 
 ```json
@@ -86,10 +86,11 @@ The records live in the ignored, local-only `data/submission_venues_private.json
 Keep this file out of `static/` and Git. A false setting omits the details from
 the generated HTML entirely. New checkouts need a private copy of the records;
 the Overleaf bibliography retains the authoritative venue (`usera`) and status
-(`userb`). The downloadable PDF has its own setting in `Long/Long_CV.tex`:
-`\showsubmissionvenuestrue` includes these fields and
-`\showsubmissionvenuesfalse` hides them. Recompile and replace `static/CV.pdf`
-when changing the PDF setting; rebuilding Hugo does not change PDF contents.
+(`userb`). For the downloadable PDF, compile `CV_jobmarket/main_website.tex`
+with XeLaTeX and Biber in the Overleaf CV project. It reads the current
+`main.tex` and applies the website visibility settings separately from the
+job application versions. Check the public copy before replacing
+`static/CV.pdf`. Hugo copies the PDF without recompiling it.
 
 Preprints are sorted alphabetically by title, ignoring case and extra whitespace.
 Other publication subsections retain their configured order.
