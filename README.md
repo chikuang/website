@@ -89,8 +89,10 @@ the Overleaf bibliography retains the authoritative venue (`usera`) and status
 (`userb`). For the downloadable PDF, compile `CV_jobmarket/main_website.tex`
 with XeLaTeX and Biber in the Overleaf CV project. It reads the current
 `main.tex` and applies the website visibility settings separately from the
-job application versions. Check the public copy before replacing
-`static/CV.pdf`. Hugo copies the PDF without recompiling it.
+job application versions. The public CV lists ongoing project titles and
+authors. It omits submission details, pending and unsuccessful funding
+applications, citizenship, and referee contact information. Check the public
+copy before replacing `static/CV.pdf`. Hugo copies the PDF without recompiling it.
 
 Preprints are sorted alphabetically by title, ignoring case and extra whitespace.
 Other publication subsections retain their configured order.
