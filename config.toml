@@ -402,7 +402,7 @@ software_category = "Health Economic Evaluation"
 [[params.softwares.software]]
     name = "survCER"
     authors = "*Wenpu Ma, Gengsheng Qin & **Chi-Kuang Yeh**"
-    desc = "An R package for estimating average and incremental cost-effectiveness ratios and their confidence intervals when medical costs and survival times are right-censored. Version 0.1.0 is available on GitHub. *CRAN release pending.*"
+    desc = "An R package for estimating average and incremental cost-effectiveness ratios and their confidence intervals when medical costs and survival times are right-censored."
     github_link = "https://github.com/sleepimon/survCER"
 
 [[params.softwares]]
