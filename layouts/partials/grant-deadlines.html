@@ -2,6 +2,7 @@
 {{- $now := time.Now -}}
 {{- $count := 0 -}}
 {{- $next := dict -}}
+{{- $marks := dict "Mozilla Foundation" "grant-radar/funders/mozilla.svg" "Microsoft Research" "grant-radar/funders/microsoft.svg" "GSU" "images/institutions/georgia-state-mark.svg" "NSF MRI" "grant-radar/funders/nsf.png" "NSF CAREER" "grant-radar/funders/nsf.png" "NOAA Climate Program Office" "grant-radar/funders/noaa.png" "NIH R21" "grant-radar/funders/nih.svg" -}}
 {{- range sort $data.deadlines "expires_at" -}}
   {{- if and (not $next) (gt (time.AsTime .expires_at) $now) -}}{{- $next = . -}}{{- end -}}
 {{- end -}}
@@ -13,12 +14,9 @@
   </summary>
   <div class="grant-deadlines__body">
   <div class="grant-deadlines__header">
-    <div>
-      <h2 id="grant-deadlines-title">Upcoming grant deadlines</h2>
-    </div>
+    <h2 id="grant-deadlines-title">Upcoming faculty deadlines</h2>
     <a class="grant-deadlines__open" href="{{ $data.app_url }}" target="_blank" rel="noopener noreferrer">Full list <span aria-hidden="true">↗</span><span class="grant-deadlines__sr"> (new tab)</span></a>
   </div>
-  <p class="grant-deadlines__intro">Next three faculty funding deadlines · statistics &amp; machine learning</p>
   <ol class="grant-deadlines__list">
   {{- range sort $data.deadlines "expires_at" }}
     {{- $upcoming := gt (time.AsTime .expires_at) $now -}}
@@ -30,16 +28,28 @@
         {{- $link = (index .sources 0).url -}}
       {{- end -}}
       <a class="grant-deadlines__main" href="{{ $link }}" target="_blank" rel="noopener noreferrer" aria-label="{{ .title }} (opens in a new tab)">
-        <span class="grant-deadlines__date"><time datetime="{{ .date }}"><span>{{ (time.AsTime .date).Format "Jan" }}</span><strong>{{ (time.AsTime .date).Format "02" }}</strong><span>{{ (time.AsTime .date).Format "2006" }}</span></time></span>
-        <span class="grant-deadlines__content"><strong>{{ .title }}</strong><span>{{ .timing }}</span></span>
+        {{- with index $marks .agency }}{{ if fileExists (printf "static/%s" .) }}
+        <img class="grant-deadlines__logo" src="{{ . | relURL }}" width="30" height="30" alt="" loading="lazy">
+        {{ end }}{{ end -}}
+        <span class="grant-deadlines__content">
+          <strong>{{ .title }}</strong>
+          <span><time datetime="{{ .date }}">{{ (time.AsTime .date).Format "Jan 2, 2006" }}</time> · {{ .timing }}</span>
+        </span>
         <span class="grant-deadlines__countdown" data-grant-countdown>Upcoming</span>
       </a>
-      <p class="grant-deadlines__note">{{ .note }} <span class="grant-deadlines__sources">{{ range $i, $source := .sources }}{{ if $i }} · {{ end }}<a href="{{ $source.url }}" target="_blank" rel="noopener noreferrer">{{ $source.label }}<span class="grant-deadlines__sr"> (official source, new tab)</span></a>{{ end }}</span></p>
+      <details class="grant-deadlines__extra">
+        <summary>Eligibility &amp; sources</summary>
+        <p class="grant-deadlines__note">{{ .note }} {{ range $i, $source := .sources }}{{ if $i }} · {{ end }}<a href="{{ $source.url }}" target="_blank" rel="noopener noreferrer">{{ $source.label }}<span class="grant-deadlines__sr"> (official source, new tab)</span></a>{{ end }}</p>
+      </details>
     </li>
   {{- end }}
   </ol>
   <p class="grant-deadlines__empty" data-grant-empty{{ if $count }} hidden{{ end }}>No upcoming dates remain in this reviewed list. <a href="{{ $data.app_url }}" target="_blank" rel="noopener noreferrer">Open Grant Radar for more opportunities ↗</a></p>
-  <p class="grant-deadlines__footer">Public funding dates · sources reviewed {{ (time.AsTime $data.reviewed).Format "Jan 2, 2006" }}.</p>
+  <div class="grant-deadlines__links">
+    <a href="{{ $data.app_url }}#ongoing" target="_blank" rel="noopener noreferrer">Ongoing ↗</a>
+    <a href="{{ $data.app_url }}#past-due" target="_blank" rel="noopener noreferrer">Past due ↗</a>
+    <span>Last Update <time datetime="{{ (time.In "America/New_York" $now).Format "2006-01-02" }}">{{ (time.In "America/New_York" $now).Format "Jan 2, 2006" }}</time></span>
+  </div>
   <noscript><p class="grant-deadlines__footer">Dates shown as of the latest website build. Open the full list to check upcoming opportunities.</p></noscript>
   </div>
 </details>

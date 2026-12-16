@@ -3,7 +3,11 @@
 The Home panel contains a native details/summary dropdown, closed by default.
 Its heading shows a custom kawaii calendar emoji and the nearest deadline; opening
 it reveals the three-item list and the Full list link. Keyboard Enter/Space
-toggles the native control without JavaScript.
+toggles the native control without JavaScript. Keep the green ongoing and
+rose past-due links pointed at the matching list anchors. The widget uses local
+funder logos and the existing Georgia State mark. Eligibility and official
+sources expand independently. Last Update shows the New York build date.
+The reviewed field in the data file remains the source verification date.
 
 The Home panel displays the next three public faculty funding deadlines, ordered
 by their cutoff. Full list opens `https://chikuang.github.io/grant-radar/`.
