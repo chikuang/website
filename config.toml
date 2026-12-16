@@ -397,6 +397,15 @@ software_category = "Functional Data Analysis"
     cran = "https://cran.r-project.org/web/packages/rtForecastEval/"
 
 [[params.softwares]]
+software_category = "Health Economic Evaluation"
+
+[[params.softwares.software]]
+    name = "survCER"
+    authors = "*Wenpu Ma, Gengsheng Qin & **Chi-Kuang Yeh**"
+    desc = "An R package for estimating average and incremental cost-effectiveness ratios and their confidence intervals when medical costs and survival times are right-censored. Version 0.1.0 is available on GitHub. *CRAN release pending.*"
+    github_link = "https://github.com/sleepimon/survCER"
+
+[[params.softwares]]
 software_category = "AI and Machine Learning" 
 [[params.softwares.software]]
     name = "ragR"
@@ -494,7 +503,7 @@ year = "PhD Student"
 name = "Wenpu Ma"
 last_name = "Ma"
 position = "Biostatistics"
-description = "Wenpu is working on cost-effectiveness analysis related problems."
+description = "Wenpu develops methods for estimating cost-effectiveness ratios from censored data and maintains the R package [[![Software](/images/software-coder.svg?v=2) survCER]](https://github.com/sleepimon/survCER \"survCER on GitHub\")."
 co_supervisor = "Gengsheng Qin"
 co_supervisor_link = "https://cas.gsu.edu/profile/gengsheng-qin/"
 email = ""
