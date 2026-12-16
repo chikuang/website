@@ -16,7 +16,7 @@
     <div>
       <h2 id="grant-deadlines-title">Upcoming grant deadlines</h2>
     </div>
-    <a class="grant-deadlines__open" href="{{ $data.app_url }}" target="_blank" rel="noopener noreferrer">Open app <span aria-hidden="true">↗</span><span class="grant-deadlines__sr"> (new tab)</span></a>
+    <a class="grant-deadlines__open" href="{{ $data.app_url }}" target="_blank" rel="noopener noreferrer">Full list <span aria-hidden="true">↗</span><span class="grant-deadlines__sr"> (new tab)</span></a>
   </div>
   <p class="grant-deadlines__intro">Next three faculty funding deadlines · statistics &amp; machine learning</p>
   <ol class="grant-deadlines__list">
@@ -25,7 +25,11 @@
     {{- $visible := and $upcoming (lt $count 3) -}}
     {{- if $visible }}{{ $count = add $count 1 }}{{ end -}}
     <li class="grant-deadlines__item" data-grant-id="{{ .id }}" data-agency="{{ .agency }}" data-expires-at="{{ .expires_at }}" data-date="{{ .date }}" data-timezone="{{ .timezone }}"{{ if not $visible }} hidden{{ end }}>
-      <a class="grant-deadlines__main" href="{{ $data.app_url }}" target="_blank" rel="noopener noreferrer" aria-label="{{ .title }} — open Grant Radar in a new tab">
+      {{- $link := printf "%s#grant=%s" $data.app_url .id -}}
+      {{- if or (hasPrefix .id "gsu-") (hasPrefix .id "georgia-") -}}
+        {{- $link = (index .sources 0).url -}}
+      {{- end -}}
+      <a class="grant-deadlines__main" href="{{ $link }}" target="_blank" rel="noopener noreferrer" aria-label="{{ .title }} (opens in a new tab)">
         <span class="grant-deadlines__date"><time datetime="{{ .date }}"><span>{{ (time.AsTime .date).Format "Jan" }}</span><strong>{{ (time.AsTime .date).Format "02" }}</strong><span>{{ (time.AsTime .date).Format "2006" }}</span></time></span>
         <span class="grant-deadlines__content"><strong>{{ .title }}</strong><span>{{ .timing }}</span></span>
         <span class="grant-deadlines__countdown" data-grant-countdown>Upcoming</span>
@@ -35,8 +39,8 @@
   {{- end }}
   </ol>
   <p class="grant-deadlines__empty" data-grant-empty{{ if $count }} hidden{{ end }}>No upcoming dates remain in this reviewed list. <a href="{{ $data.app_url }}" target="_blank" rel="noopener noreferrer">Open Grant Radar for more opportunities ↗</a></p>
-  <p class="grant-deadlines__footer">Public funding dates · sources reviewed {{ (time.AsTime $data.reviewed).Format "Jan 2, 2006" }}. Personal reminders are in the app.</p>
-  <noscript><p class="grant-deadlines__footer">Dates shown as of the latest website build. Open the app to check upcoming opportunities.</p></noscript>
+  <p class="grant-deadlines__footer">Public funding dates · sources reviewed {{ (time.AsTime $data.reviewed).Format "Jan 2, 2006" }}.</p>
+  <noscript><p class="grant-deadlines__footer">Dates shown as of the latest website build. Open the full list to check upcoming opportunities.</p></noscript>
   </div>
 </details>
 <script defer src="{{ "js/grant-deadlines.js" | relURL }}?v={{ readFile "static/js/grant-deadlines.js" | md5 }}"></script>

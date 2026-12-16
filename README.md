@@ -179,10 +179,10 @@ and redundant `public/` output are ignored by Git.
 ## Grant Radar widget
 
 The Home panel includes the next three reviewed faculty grant deadlines with
-countdowns and a link to the private Grant Radar app. Public dates are maintained
+countdowns and a link to the public Grant Radar list. Public dates are maintained
 in `data/grant_deadlines.json`; see [widget maintenance](docs/grant-deadlines.md).
 
-Grant Radar: [chikuang.github.io/grant-radar/](https://chikuang.github.io/grant-radar/). The app interface stays at this address. Normal ChatGPT sign-in returns to the GitHub app; authenticated requests sync with the owner-protected cloud data service.
+[Grant Radar](https://chikuang.github.io/grant-radar/) displays the same read-only funding list as [the standalone public page](https://chikuang.github.io/grant-radar-public/). Both open without sign-in or profile setup. Follow [the publishing guide](docs/grant-deadlines.md) to update both from the public build.
 
 Reference Letter and the two Fun Things map menus use original kawaii PNG icons
 matching the Grant Radar mascot. Configure `fold_icon` on introduction paragraphs

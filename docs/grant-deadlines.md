@@ -2,15 +2,14 @@
 
 The Home panel contains a native details/summary dropdown, closed by default.
 Its heading shows a custom kawaii calendar emoji and the nearest deadline; opening
-it reveals the full three-item list and the Open app link. Keyboard Enter/Space
+it reveals the three-item list and the Full list link. Keyboard Enter/Space
 toggles the native control without JavaScript.
 
 The Home panel displays the next three public faculty funding deadlines, ordered
-by their cutoff. Every title and the Open app link opens the existing private
-Grant Radar workspace through `https://chikuang.github.io/grant-radar/`;
-its usual sign-in and access rules still apply. The widget
-never requests profile data, proposal notes, tracked items, or private reminders.
-It is a public opportunity list, not a synchronized view of saved proposals.
+by their cutoff. Full list opens `https://chikuang.github.io/grant-radar/`.
+Titles open the relevant public row with `#grant=ID`. GSU and Georgia entries
+link directly to their official notices because the general list excludes the
+campus shortlist. Neither page requests an account or profile.
 
 `data/grant_deadlines.json` is the reviewed public subset of Grant Radar's curated
 catalog. Update this file when funding calls change, then rebuild Hugo and publish
@@ -94,23 +93,17 @@ Publish relevant generated pages plus `css/grant-deadlines.css` and
 The original transparent mascot was generated with the built-in image generation
 tool. Its optimized 160px PNG is `static/images/grant-radar-kawaii.png`.
 
-## App address
+## Public list
 
-`static/grant-radar/` contains the production interface at
-`https://chikuang.github.io/grant-radar/`. It does not redirect. The same app
-interface handles discovery, student resources, proposal editing, reminders,
-and calendar downloads at the GitHub address.
+Both GitHub addresses serve the same public, read-only list. Maintain the
+independent catalogue in `chikuang/grant-radar-public` under `lib/catalog.ts`.
+Check award labels against full amounts and preserve verification dates unless
+the official sources were checked. Run `npm test` and `npm run build`, then
+publish the source and `docs/` together on that repository's main branch.
 
-Select Sign in with ChatGPT. Sign-in uses the same tab and returns to the fixed
-GitHub app address. Single-use PKCE codes become revocable, time-limited sessions;
-the interface does not open a persistent connection window. Profiles and
-proposals remain in the existing cloud database, and every data endpoint
-restricts access to the configured owner. GitHub receives only the interface
-bundle, never private defaults, records, or backend credentials.
-
-The private Grant Radar source owns `github-portal/`. Build it with its
-`vite.github.config.ts` and copy only `github-portal-dist/` here and to the Pages
-repository. The authenticated API requires a public Sites gateway; the separate
-application owner restriction remains mandatory. Do not change the Sites access
-setting without the user's explicit approval. Deploy the owner-protected
-backend before publishing this interface.
+Copy its relative-path build from `docs/` (index, referenced assets, favicon
+and mascot) to `static/grant-radar/` here and `grant-radar/` in the Pages
+checkout. Keep the homepage dropdown, review the three upcoming faculty dates
+and test the row links. Check both published lists without an account.
+Do not deploy the retired sign-in portal or include a private backend,
+profile, personal recommendations, browser records, notes or credentials.
