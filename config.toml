@@ -567,7 +567,7 @@ name = "Muhammad Aimal Rehman"
 scholar_link = "https://scholar.google.com/citations?hl=en&user=dCnZvNkAAAAJ"
 last_name = "Rehman"
 position = "Applied Statistics (Thesis track)"
-description = "Aimal is working on uncertainty quantification for retrieval-augmented generation (RAG), including conformal factuality control for multi-hop and agentic RAG, see [[![Project](/images/paper-note.svg) ragR]](https://arxiv.org/abs/2604.23515 \"ragR: Retrieval-Augmented Generation and RAG assessment in R\"), [[![Project](/images/paper-note.svg) Multi-Hop RAG]](https://arxiv.org/abs/2609.38222 \"Conformal factuality control for multi-hop retrieval-augmented generation\"), [[![Project](/images/paper-note.svg) Agentic RAG]](https://arxiv.org/abs/2610.34872 \"Adaptive retrieval, selective answers: evaluating conformal factuality in agentic RAG\"), [[![Software](/images/software-coder.svg?v=2) S1]](https://cran.r-project.org/web/packages/ragR/index.html \"Software 1\")"
+description = "Aimal is working on uncertainty quantification for retrieval-augmented generation (RAG), including conformal factuality control for multi-hop and agentic RAG, see [[![Project](/images/paper-note.svg) ragR]](https://arxiv.org/abs/2604.23515 \"ragR: Retrieval-Augmented Generation and RAG assessment in R\"), [[![Project](/images/paper-note.svg) Multi-Hop RAG]](https://arxiv.org/abs/2609.38222 \"Conformal factuality control for multi-hop retrieval-augmented generation\"), [[![Project](/images/paper-note.svg) Agentic RAG]](https://arxiv.org/abs/2610.34872 \"Adaptive retrieval, selective answers: evaluating conformal factuality in agentic RAG\"), [[![Software](/images/software-coder.svg?v=2) ragR]](https://cran.r-project.org/web/packages/ragR/index.html \"ragR software\")"
 link = "https://www.linkedin.com/in/aimalrehman/"
 github_link = "https://github.com/aimalrehman92/"
 [[params.group.member.activity]]
@@ -581,7 +581,7 @@ url = "https://mathstat.gsu.edu/2026/10/23/ms-thesis-student-muhammad-aimal-rehm
 name = "Seoyoung Kim"
 last_name = "Kim"
 position = "Applied Statistics"
-description = "Seoyoung is working on human annotation and retrieval-augmented generation (RAG), see [[![Project](/images/paper-note.svg) ragR]](https://arxiv.org/abs/2604.23515 \"ragR: Retrieval-Augmented Generation and RAG assessment in R\"), [[![Software](/images/software-coder.svg?v=2) S1]](https://cran.r-project.org/web/packages/ragR/index.html \"ragR software\")"
+description = "Seoyoung is working on human annotation and retrieval-augmented generation (RAG), see [[![Project](/images/paper-note.svg) ragR]](https://arxiv.org/abs/2604.23515 \"ragR: Retrieval-Augmented Generation and RAG assessment in R\"), [[![Software](/images/software-coder.svg?v=2) ragR]](https://cran.r-project.org/web/packages/ragR/index.html \"ragR software\")"
 link = "https://www.linkedin.com/in/kimsyoung/"
 
 [[params.group.member]]
@@ -628,7 +628,7 @@ last_name = "Lu"
 position = "Applied Statistics"
 # LinkedIn experience verified 2026-12-02; current role began November 2026.
 position_after_graduation = "Service inventory planning systems analyst | testing at KLA"
-description = "Zhili worked on retrieval-augmented generation (RAG) problems, see [[![Project](/images/paper-note.svg) ragR]](https://arxiv.org/abs/2604.23515 \"ragR: Retrieval-Augmented Generation and RAG assessment in R\"), [[![Software](/images/software-coder.svg?v=2) S1]](https://cran.r-project.org/web/packages/ragR/index.html \"Software 1\")"
+description = "Zhili worked on retrieval-augmented generation (RAG) problems, see [[![Project](/images/paper-note.svg) ragR]](https://arxiv.org/abs/2604.23515 \"ragR: Retrieval-Augmented Generation and RAG assessment in R\"), [[![Software](/images/software-coder.svg?v=2) ragR]](https://cran.r-project.org/web/packages/ragR/index.html \"ragR software\")"
 link = "https://www.linkedin.com/in/delorislu/"
 
 [[params.group.member]]
