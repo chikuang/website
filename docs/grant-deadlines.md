@@ -101,9 +101,10 @@ Check award labels against full amounts and preserve verification dates unless
 the official sources were checked. Run `npm test` and `npm run build`, then
 publish the source and `docs/` together on that repository's main branch.
 
-Copy its relative-path build from `docs/` (index, referenced assets, favicon
-and mascot) to `static/grant-radar/` here and `grant-radar/` in the Pages
-checkout. Keep the homepage dropdown, review the three upcoming faculty dates
+Copy its relative-path build from `docs/` (index, referenced assets, `funders/`
+logos, favicon and mascot) to `static/grant-radar/` here and `grant-radar/` in
+the Pages checkout. Verify local logo paths on both sites. Unrecognised funders
+display their names alone. Keep the homepage dropdown, review the three faculty dates
 and test the row links. Check both published lists without an account.
 Do not deploy the retired sign-in portal or include a private backend,
 profile, personal recommendations, browser records, notes or credentials.
