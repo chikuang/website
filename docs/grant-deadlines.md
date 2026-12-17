@@ -12,8 +12,10 @@ The reviewed field in the data file remains the source verification date.
 The Home panel displays the next three public faculty funding deadlines, ordered
 by their cutoff. Full list opens `https://chikuang.github.io/grant-radar/`.
 Titles open the relevant public row with `#grant=ID`. GSU and Georgia entries
-link directly to their official notices because the general list excludes the
-campus shortlist. Neither page requests an account or profile.
+link directly to their official notices. The Georgia and Canada shortcuts open
+the public directory filtered by region. The Canada view can narrow results to
+faculty based abroad. Keep host, partner and eligibility conditions visible.
+Neither page requests an account or profile.
 
 `data/grant_deadlines.json` is the reviewed public subset of Grant Radar's curated
 catalog. Update this file when funding calls change, then rebuild Hugo and publish
@@ -33,7 +35,7 @@ catalogue refresh. Microsoft AIEI retains its extended December 31 cutoff.
 
 The next three faculty dates are Mozilla's required fellowship LOI (December 17,
 11:59 pm Pacific), Microsoft AIEI (December 31, 6 pm Pacific) and GSU internal
-faculty grants (January 13; cutoff time unpublished). Mozilla accepts individual
+faculty grants (January 13 at 11:59 pm, time zone to confirm). Mozilla accepts individual
 applicants who are employed or studying; the independent track requires a
 public-interest technology project and open outputs. Confirm institutional
 outside-activity rules and conflicting in-person attendance language in its RFP
@@ -46,9 +48,13 @@ window is explicitly announced in NSF 27-500, without organisational proposal
 limits or an earlier LOI. A shared instrument, institutional operating commitment
 and routing are required. NOAA expressly permits full proposals without the
 optional November LOI; Earth-system or hazard-resilience scope and institutional
-registrations still matter. GSU's internal-grants page was substantively checked
-through its official search-index text; direct access returned 403, so the full
-call and cutoff time need confirmation in InfoReady.
+registrations still matter. The December 17 regional update checked the GSU Cycle 2
+notice and added Round 31 of Affordable Learning Georgia and the Georgia Sea Grant
+pre-proposal to the queue. The GSU and Sea Grant notices list hours without a
+zone. Keep date-only expiry at the end of the local day until confirmed.
+The Georgia CTSA pilot excludes GSU as lead. Georgia CORE needs two institutions
+and the full announcement is pending. Canadian visitor nominations depend on
+a qualified host. Keep these conditional routes in the regional list.
 
 Simons Travel Support is excluded until mathematics-department, tenure and
 other-funding restrictions are confirmed. Simons Scientific Software requires a

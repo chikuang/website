@@ -12,11 +12,13 @@ assert.deepEqual(select('2027-01-01T02:00:00Z'), ['gsu-faculty','nsf-mri-2027','
 assert.equal(select('2027-01-14T04:59:59Z')[0], 'gsu-faculty');
 assert.deepEqual(select('2027-01-14T05:00:00Z'), ['nsf-mri-2027','noaa-cpo-ml-2027','nih-r21-feb-2027']);
 assert.equal(select('2027-01-29T21:59:59Z')[0], 'nsf-mri-2027');
-assert.deepEqual(select('2027-01-29T22:00:00Z'), ['noaa-cpo-ml-2027','nih-r21-feb-2027','nsf-career']);
+assert.deepEqual(select('2027-01-29T22:00:00Z'), ['noaa-cpo-ml-2027','nih-r21-feb-2027','georgia-alg-research-31']);
 assert.equal(select('2027-02-10T07:58:59Z')[0], 'noaa-cpo-ml-2027');
-assert.deepEqual(select('2027-02-10T07:59:00Z'), ['nih-r21-feb-2027','nsf-career']);
+assert.deepEqual(select('2027-02-10T07:59:00Z'), ['nih-r21-feb-2027','georgia-alg-research-31','georgia-sea-28']);
 assert.equal(select('2027-02-16T21:59:59Z')[0], 'nih-r21-feb-2027');
-assert.deepEqual(select('2027-02-16T22:00:00Z'), ['nsf-career']);
+assert.deepEqual(select('2027-02-16T22:00:00Z'), ['georgia-alg-research-31','georgia-sea-28','nsf-career']);
+assert.deepEqual(select('2027-03-06T04:59:00Z'), ['georgia-sea-28','nsf-career']);
+assert.deepEqual(select('2027-03-13T05:00:00Z'), ['nsf-career']);
 assert.deepEqual(select('2027-07-28T21:00:00Z'), []);
 assert.equal(daysUntil(byId('mozilla-fellowship-2027'),new Date('2026-12-13T11:28:43Z')), 4);
 assert.equal(daysUntil(byId('mozilla-fellowship-2027'),new Date('2026-12-18T07:30:00Z')), 0); // still December 17 Pacific

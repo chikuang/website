@@ -2,7 +2,7 @@
 {{- $now := time.Now -}}
 {{- $count := 0 -}}
 {{- $next := dict -}}
-{{- $marks := dict "Mozilla Foundation" "grant-radar/funders/mozilla.svg" "Microsoft Research" "grant-radar/funders/microsoft.svg" "GSU" "images/institutions/georgia-state-mark.svg" "NSF MRI" "grant-radar/funders/nsf.png" "NSF CAREER" "grant-radar/funders/nsf.png" "NOAA Climate Program Office" "grant-radar/funders/noaa.png" "NIH R21" "grant-radar/funders/nih.svg" -}}
+{{- $marks := dict "Mozilla Foundation" "grant-radar/funders/mozilla.svg" "Microsoft Research" "grant-radar/funders/microsoft.svg" "GSU" "images/institutions/georgia-state-mark.svg" "ALG" "grant-radar/funders/alg.png" "Georgia Sea Grant" "grant-radar/funders/uga-sea-grant.png" "NSF MRI" "grant-radar/funders/nsf.png" "NSF CAREER" "grant-radar/funders/nsf.png" "NOAA Climate Program Office" "grant-radar/funders/noaa.png" "NIH R21" "grant-radar/funders/nih.svg" -}}
 {{- range sort $data.deadlines "expires_at" -}}
   {{- if and (not $next) (gt (time.AsTime .expires_at) $now) -}}{{- $next = . -}}{{- end -}}
 {{- end -}}
@@ -48,6 +48,8 @@
   <div class="grant-deadlines__links">
     <a href="{{ $data.app_url }}#ongoing" target="_blank" rel="noopener noreferrer">Ongoing ↗</a>
     <a href="{{ $data.app_url }}#past-due" target="_blank" rel="noopener noreferrer">Past due ↗</a>
+    <a href="{{ $data.app_url }}?region=georgia" target="_blank" rel="noopener noreferrer">Georgia ↗</a>
+    <a href="{{ $data.app_url }}?region=canada" target="_blank" rel="noopener noreferrer">Canada ↗</a>
     <span>Last Update <time datetime="{{ (time.In "America/New_York" $now).Format "2006-01-02" }}">{{ (time.In "America/New_York" $now).Format "Jan 2, 2006" }}</time></span>
   </div>
   <noscript><p class="grant-deadlines__footer">Dates shown as of the latest website build. Open the full list to check upcoming opportunities.</p></noscript>

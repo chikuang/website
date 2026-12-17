@@ -46,12 +46,16 @@
       "timezone": "America/New_York",
       "expires_at": "2027-01-14T05:00:00Z",
       "date_only": true,
-      "timing": "Cycle 2 · confirm cutoff in InfoReady",
-      "note": "GSU faculty research support; check the relevant funding level.",
+      "timing": "Cycle 2 · 11:59 pm · verify time zone",
+      "note": "GSU faculty can request up to $10,000, $20,000 or $40,000 by tier. Confirm the cutoff zone in InfoReady.",
       "sources": [
         {
-          "label": "GSU call",
-          "url": "https://ursa.research.gsu.edu/research-development/internal-grants-program/"
+          "label": "Cycle 2 notice",
+          "url": "https://ursa.research.gsu.edu/2026/11/20/faculty-internal-grants-program-cycle-2/"
+        },
+        {
+          "label": "InfoReady",
+          "url": "https://gsu.infoready4.com/#freeformCompetitionDetail/2058492"
         }
       ]
     },
@@ -100,6 +104,47 @@
         {
           "label": "NIH call",
           "url": "https://grants.nih.gov/grants/guide/pa-files/PA-25-304.html"
+        }
+      ]
+    },
+    {
+      "id": "georgia-alg-research-31",
+      "title": "Affordable Learning Georgia · Round 31",
+      "agency": "ALG",
+      "date": "2027-03-05",
+      "timezone": "America/New_York",
+      "expires_at": "2027-03-06T04:59:00Z",
+      "timing": "11:59 pm Eastern · signed support required",
+      "note": "USG teams can study open education with a non-instructional collaborator. Up to $10,000 for research. Transformation and continuous improvement share this deadline.",
+      "sources": [
+        {
+          "label": "Apply",
+          "url": "https://affordablelearninggeorgia.org/grants/apply/"
+        },
+        {
+          "label": "Round 31 call (DOCX)",
+          "url": "https://affordablelearninggeorgia.org/wp-content/uploads/RFP_current-R31.docx"
+        }
+      ]
+    },
+    {
+      "id": "georgia-sea-28",
+      "title": "Georgia Sea Grant · pre-proposal",
+      "agency": "Georgia Sea Grant",
+      "date": "2027-03-12",
+      "timezone": "America/New_York",
+      "expires_at": "2027-03-13T05:00:00Z",
+      "date_only": true,
+      "timing": "11:30 pm · verify time zone",
+      "note": "Georgia coastal research. Lead one proposal across tracks. Arrange a 50% nonfederal match and allow two weeks for registration. A pre-proposal is required for the May 28 full stage.",
+      "sources": [
+        {
+          "label": "Georgia Sea Grant",
+          "url": "https://gacoast.uga.edu/research/biennial-funding/"
+        },
+        {
+          "label": "Updated call (PDF)",
+          "url": "https://gacoast.uga.edu/wp-content/uploads/2026/12/GASG-MAREX-RFP-2028-30_Updated-Dec152026.pdf"
         }
       ]
     },
