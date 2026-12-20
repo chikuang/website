@@ -28,19 +28,20 @@ cycles, student-only awards, and calls requiring an unmet earlier application
 stage are excluded. Amazon's Fall 2026 tracks are grouped because a PI can
 submit one proposal per call period. Eligibility still depends on each call.
 
-The December 13 review preserves closed rounds and their original dates, including
-GADRC's November 30 required LOI and the December 1 Canada master's, Simons Empire
-AI and Math+AI calls. Saved proposal dates in either app are never changed by a
-catalogue refresh. Microsoft AIEI retains its extended December 31 cutoff.
+The December 20 review puts Microsoft AI Economy Institute (December 31,
+6 pm Pacific), the PCORI methods LOI (January 6, 5 pm Eastern) and GSU Cycle 2
+(January 13, 11:59 pm, zone to confirm) first. Mozilla’s December 17 LOI is
+closed. Its invited March stage is not a new opportunity.
 
-The next three faculty dates are Mozilla's required fellowship LOI (December 17,
-11:59 pm Pacific), Microsoft AIEI (December 31, 6 pm Pacific) and GSU internal
-faculty grants (January 13 at 11:59 pm, time zone to confirm). Mozilla accepts individual
-applicants who are employed or studying; the independent track requires a
-public-interest technology project and open outputs. Confirm institutional
-outside-activity rules and conflicting in-person attendance language in its RFP
-and FAQ. The invited March full application does not replace the required LOI.
-Microsoft needs a policy-relevant AI/work project and workshop commitments.
+Use one PCORI slot for the four research calls sharing the PI and dual-PI
+submission limit. Multiple LOIs across these calls disqualify all of them.
+The Georgia CF pilot requires a January 25 LOI. GSU is among its six eligible
+institutions. The February 5 NIH slot links the NLM bioinformatics call and
+the separate parent R01. Do not submit overlapping work. The RWE prize has
+separate US cash-prize rules. The Emory pilot requires a center scientist.
+The extended January 7 NSTC deadline is for a Taiwan host following campus
+review. Neither a host nor eligibility for an individual prize is assumed.
+Keep unconfirmed routes in the directory.
 
 NSF MRI (January 29, 5 pm Eastern), NOAA CPO ML (February 9, 11:59 pm Pacific), NIH
 R21 (February 16, new applications) and CAREER remain queued. MRI's January 4–29

@@ -1,27 +1,7 @@
 {
-  "reviewed": "2026-12-13",
+  "reviewed": "2026-12-20",
   "app_url": "https://chikuang.github.io/grant-radar/",
   "deadlines": [
-    {
-      "id": "mozilla-fellowship-2027",
-      "title": "Mozilla Independent Fellowship — LOI",
-      "agency": "Mozilla Foundation",
-      "date": "2026-12-17",
-      "timezone": "America/Los_Angeles",
-      "expires_at": "2026-12-18T07:59:00Z",
-      "timing": "11:59 pm Pacific · required letter of intent",
-      "note": "Individual public-interest technology fellowship; employment is allowed. Confirm open-licensing, personal-award and conflicting attendance terms.",
-      "sources": [
-        {
-          "label": "Mozilla call",
-          "url": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/"
-        },
-        {
-          "label": "Employment, eligibility and deadline FAQ",
-          "url": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/faqs/"
-        }
-      ]
-    },
     {
       "id": "microsoft-aiei-cohort4",
       "title": "Microsoft AI Economy Institute",
@@ -30,11 +10,31 @@
       "timezone": "America/Los_Angeles",
       "expires_at": "2027-01-01T02:00:00Z",
       "timing": "6 pm Pacific · extended from November 30",
-      "note": "AI and work with policy relevance; up to two PhD-qualified PIs share one award. Confirm workshop commitments.",
+      "note": "One $75,000 research gift per proposal, with a travel allowance. Up to two PIs with terminal degrees. Requires policy-relevant research on AI and work, plus workshop participation.",
       "sources": [
         {
           "label": "Microsoft call",
           "url": "https://www.microsoft.com/en-us/research/group/aiei/aiei-open-call-4/"
+        }
+      ]
+    },
+    {
+      "id": "pcori-methods-2027",
+      "title": "PCORI Improving Methods · LOI",
+      "agency": "PCORI",
+      "date": "2027-01-06",
+      "timezone": "America/New_York",
+      "expires_at": "2027-01-06T22:00:00Z",
+      "timing": "5 pm Eastern · one LOI per PI or dual PI",
+      "note": "Up to $750,000 in direct costs over three years for patient-centered methods, including AI and study design. Choose one submission across Methods, BPS, PLACER and focused calls. Multiple LOIs disqualify all submissions. The May 4 stage is invitation only.",
+      "sources": [
+        {
+          "label": "Methods call",
+          "url": "https://www.pcori.org/funding-opportunities/announcement/improving-methods-conducting-patient-centered-comparative-clinical-effectiveness-research-pcori-funding-announcement-cycle-1-2027"
+        },
+        {
+          "label": "Submission limits (PDF)",
+          "url": "https://www.pcori.org/sites/default/files/PCORI-2027-Cycle-1-Methods-PFA.pdf"
         }
       ]
     },
@@ -60,6 +60,26 @@
       ]
     },
     {
+      "id": "georgia-cf-pilot-2027",
+      "title": "Georgia Cystic Fibrosis Pilot · LOI",
+      "agency": "Georgia CF",
+      "date": "2027-01-25",
+      "timezone": "America/New_York",
+      "expires_at": "2027-01-26T04:59:00Z",
+      "timing": "11:59 pm Eastern · required letter of intent",
+      "note": "Independent GSU faculty can apply. Confirm career stage, prior funding, center resources and disease fit. Up to $50,000 per year for two years. Full proposals by invitation.",
+      "sources": [
+        {
+          "label": "Georgia CF call (PDF)",
+          "url": "https://georgiactsa.org/_includes/documents/sections/news/gacf-p30-pilot-rfa-2027-2029-cycle.pdf"
+        },
+        {
+          "label": "Georgia CTSA notice",
+          "url": "https://georgiactsa.org/news-events/eroundup/2026/121826/index.html"
+        }
+      ]
+    },
+    {
       "id": "nsf-mri-2027",
       "title": "NSF Major Research Instrumentation",
       "agency": "NSF MRI",
@@ -72,6 +92,26 @@
         {
           "label": "NSF 27-500",
           "url": "https://www.nsf.gov/funding/opportunities/mri-major-research-instrumentation-program/nsf27-500/solicitation"
+        }
+      ]
+    },
+    {
+      "id": "nih-nlm-bioinformatics-2027",
+      "title": "NIH Bioinformatics and Computational Biology",
+      "agency": "NIH NLM",
+      "date": "2027-02-05",
+      "timezone": "America/New_York",
+      "expires_at": "2027-02-05T22:00:00Z",
+      "timing": "5 pm Eastern · new R01 applications",
+      "note": "Up to $250,000 in direct costs per year for four years. Innovative biomedical methods and software. Confirm institutional routing and avoid overlapping applications to the parent R01.",
+      "sources": [
+        {
+          "label": "NLM call",
+          "url": "https://files.simpler.grants.gov/opportunities/ca108e77-69f6-4d3a-9723-a1353076a4ad/attachments/1882a2af-b08d-49bf-8edd-08ac7ad5facd/PAR-26-040-Full-Announcement.html"
+        },
+        {
+          "label": "Parent R01",
+          "url": "https://grants.nih.gov/grants/guide/pa-files/PA-25-301.html"
         }
       ]
     },
