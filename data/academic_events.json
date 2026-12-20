@@ -1,6 +1,6 @@
 {
   "timezone": "America/New_York",
-  "last_reviewed": "2026-12-13",
+  "last_reviewed": "2026-12-20",
   "categories": [
     {
       "id": "research",
@@ -138,10 +138,10 @@
       "url": "https://www.s4.petitinstitute.ibb.gatech.edu/news/events/suddath-symposium",
       "start": "2027-03-03",
       "end": "2027-03-04",
-      "location": "Georgia Tech, Atlanta",
+      "location": "Georgia Tech, Atlanta, Petit Biotechnology Building, Suddath Seminar Room 1128",
       "category": "research",
-      "description": "Experimental, computational, and AI approaches to predictive biomedical models, drug development, and toxicity assessment. Venue: Petit Biotechnology Building, Suddath Seminar Room 1128.",
-      "verified": "2026-12-13"
+      "description": "How can computational models and AI help predict human responses to treatment? The [preliminary programme](https://bioresearch.gatech.edu/suddath-symposium-agenda) includes a session on integrating experimental and computational models on March 3 and a poster session at 11:30 a.m. on March 4.",
+      "verified": "2026-12-20"
     },
     {
       "id": "aphl-2027",
@@ -152,7 +152,7 @@
       "location": "Hyatt Regency Atlanta",
       "category": "research",
       "description": "An applied public-health laboratory conference with tracks on pathogen genomics, infectious-disease outbreaks, and surveillance. The March 15 Advanced Molecular Detection workshop covers metagenomic sequencing, bioinformatics workflows, and genomic epidemiology.",
-      "verified": "2026-12-13",
+      "verified": "2026-12-20",
       "deadlines": [
         {
           "label": "Abstracts (extended)",
@@ -181,7 +181,7 @@
       "location": "Hilton Atlanta",
       "category": "research",
       "description": "Includes data-driven and AI-informed dynamical systems, stochastic dynamics, and scientific applications. The travel-support deadline follows SIAM’s [dedicated travel-award page](https://www.siam.org/conferences-events/conference-support/travel-and-registration-support/).",
-      "verified": "2026-12-13",
+      "verified": "2026-12-20",
       "deadlines": [
         {
           "label": "Minisymposium proposals",
@@ -213,8 +213,18 @@
       "end": "2027-06-11",
       "location": "Hyatt Regency Atlanta",
       "category": "research",
-      "description": "Co-located computing conferences connect statistical modeling, learning theory, simulation, and computing systems. See STOC, SIGMETRICS, and SIGSIM-PADS below. [SPAA](https://spaa.acm.org/) and [PLDI](https://conf.researchr.org/home/pldi-2027/) also participate in FCRC week; check their programs for individual dates.",
-      "verified": "2026-09-26"
+      "description": "Co-located conferences on statistical modelling, learning theory, simulation and computing systems include STOC, SIGMETRICS and SIGSIM-PADS. [PLDI](https://conf.researchr.org/home/pldi-2027) and [SPAA](https://spaa.acm.org/) also take part. The [SPAA call for papers](https://spaa.acm.org/spaa-2027-call-for-papers/) includes parallel computing for machine learning.",
+      "verified": "2026-12-20",
+      "deadlines": [
+        {
+          "label": "SPAA second-cycle abstract registration (11:59 p.m. AoE)",
+          "date": "2027-01-22"
+        },
+        {
+          "label": "SPAA second-cycle papers (11:59 p.m. AoE)",
+          "date": "2027-01-29"
+        }
+      ]
     },
     {
       "id": "stoc-2027",
@@ -224,8 +234,8 @@
       "end": "2027-06-11",
       "location": "Hyatt Regency Atlanta",
       "category": "research",
-      "description": "Part of FCRC. Theory of computation, including a day on theoretical computer science and AI.",
-      "verified": "2026-12-13",
+      "description": "Part of FCRC. The main symposium runs June 6–10. A special day on theoretical computer science and AI follows on Friday, June 11.",
+      "verified": "2026-12-20",
       "deadlines": [
         {
           "label": "Paper submissions (11:59 p.m. AoE)",
@@ -250,7 +260,7 @@
       "location": "Hyatt Regency Atlanta",
       "category": "research",
       "description": "Part of FCRC. Measurement, statistical modelling, and performance analysis of computing systems. Winter submissions now have a reciprocal-reviewing requirement: nominate an eligible senior co-author unless an exemption applies. See the [full policy and exceptions](https://www.sigmetrics.org/sigmetrics2027/pages/cfp.html).",
-      "verified": "2026-12-13",
+      "verified": "2026-12-20",
       "deadlines": [
         {
           "label": "Workshop proposals (11:59 p.m. AoE)",
@@ -279,7 +289,7 @@
       "location": "Hyatt Regency Atlanta",
       "category": "research",
       "description": "Part of FCRC. Simulation methods and systems for modeling complex processes.",
-      "verified": "2026-12-13",
+      "verified": "2026-12-20",
       "deadlines": [
         {
           "label": "First-call paper submissions (extended from October 30; AoE)",
@@ -343,7 +353,7 @@
       "location": "Hyatt Regency Atlanta",
       "category": "student",
       "description": "A national STEM student research conference with presentations, mentoring, and career-development workshops. Student abstract and travel-award applications have closed; general and exhibitor registration closed December 4. See the [organizer’s information](https://emerging-researchers.org/) for participation details.",
-      "verified": "2026-12-13",
+      "verified": "2026-12-20",
       "deadlines": [
         {
           "label": "General and exhibitor registration (11:59 p.m. Eastern)",
@@ -360,7 +370,7 @@
       "location": "University of Georgia, Athens",
       "category": "student",
       "description": "A student data-analysis competition; consult the departmental calendar for participation and venue details.",
-      "verified": "2026-12-13"
+      "verified": "2026-12-20"
     },
     {
       "id": "atlanta-ai-week-2027",
@@ -368,13 +378,17 @@
       "url": "https://atlantaaiweek.com/",
       "start": "2027-04-20",
       "end": "2027-04-22",
-      "location": "Pullman Yards, 225 Rogers St NE, Atlanta",
+      "location": "Atlanta, venue to be announced",
       "category": "industry",
-      "description": "Community Day on April 20 is followed by the AI Leadership Summit and AI for Business Summit. The programme includes a signature track on AI in fintech and payments, alongside AI agents, governance, and practical business applications. The Startup and Innovation Showcase invites founders to pitch to potential customers, partners, and investors. The organizer has now confirmed [Pullman Yards as the main venue](https://atlantaaiweek.com/venue).",
-      "verified": "2026-12-13",
+      "description": "Community Day on April 20 precedes two summits on AI leadership and business applications. The [startup showcase](https://atlantaaiweek.com/showcase) begins April 21 at 1 p.m. The [AI Leadership Awards](https://atlantaaiweek.com/awards) include a category for students and early-career professionals. Check the [venue page](https://atlantaaiweek.com/venue) before making travel plans.",
+      "verified": "2026-12-20",
       "deadlines": [
         {
-          "label": "Startup showcase pitch applications",
+          "label": "AI Leadership Awards nominations (9 a.m.)",
+          "date": "2027-04-06"
+        },
+        {
+          "label": "Startup pitch applications (11:59 p.m.)",
           "date": "2027-04-06"
         }
       ]
@@ -387,8 +401,8 @@
       "end": "2027-09-09",
       "location": "Georgia World Congress Center, Atlanta",
       "category": "industry",
-      "description": "An industry exhibition and conference focused on AI applications and technology providers; the organizer's [event information](https://aiconnectexpo.com/sitemap) lists the dates and venue.",
-      "verified": "2026-11-08"
+      "description": "An exhibition and conference on how businesses use AI, with talks by industry practitioners and demonstrations by technology providers.",
+      "verified": "2026-12-20"
     },
     {
       "id": "slds-2026",
@@ -662,7 +676,7 @@
       "location": "University of Georgia, Athens; Brooks Hall, Room 145",
       "category": "seminar",
       "description": "4–5 p.m. Statistics departmental research talk. Consult the [department calendar](https://www.stat.uga.edu/events/all) for the latest room and talk details.",
-      "verified": "2026-12-13"
+      "verified": "2026-12-20"
     },
     {
       "id": "gatech-ravishankar-imaging-2026",
@@ -1101,13 +1115,13 @@
     {
       "id": "uga-pat-kilgo-causal-2027",
       "title": "UGA SCC: Pat Kilgo — Causal Inference in Observational Studies",
-      "url": "https://www.stat.uga.edu/events/content/2026/scc-seminar-data-analysis-causal-inference-observational-studies-dr-pat-kilgo",
+      "url": "https://www.stat.uga.edu/events/content/2026/scc-seminar-data-analysis-causal-inference-observational-studies-pat-kilgo",
       "start": "2027-01-26",
       "end": "2027-01-26",
       "location": "University of Georgia; venue and attendance format to be announced",
       "category": "seminar",
       "description": "3–4 p.m. Statistical Consulting Center seminar on causal inference in observational studies. The organizer has confirmed the speaker and time; further details are to be announced.",
-      "verified": "2026-12-13"
+      "verified": "2026-12-20"
     },
     {
       "id": "gatech-muralikrishnna-causal-2026",
@@ -1217,7 +1231,7 @@
       "location": "Emory University, Atlanta; venue and attendance format to be announced",
       "category": "seminar",
       "description": "Part of the 2026–2027 lecture series. Philip Resnik (University of Maryland) discusses discovering and using constructs in natural language processing for mental health. The department has announced the date and topic; time and room details are not yet listed.",
-      "verified": "2026-12-13"
+      "verified": "2026-12-20"
     },
     {
       "id": "emory-alex-tolbert-2027",
@@ -1228,18 +1242,18 @@
       "location": "Emory University, Atlanta; venue and attendance format to be announced",
       "category": "seminar",
       "description": "A Happy Hour Talk in the 2026–2027 departmental series on assessing whether artificial companions act in users’ interests. The department has announced the speaker, topic, and date; time and room details are not yet listed.",
-      "verified": "2026-12-13"
+      "verified": "2026-12-20"
     },
     {
       "id": "uga-clemson-colloquium-2027",
       "title": "UGA/Clemson Joint Statistics Colloquium — Xihong Lin",
-      "url": "https://www.stat.uga.edu/events/content/2026/ugaclemson-joint-colloquium-2027",
+      "url": "https://www.stat.uga.edu/events/content/2026/ugaclemson-joint-colloquium-2027-feat-xihong-lin",
       "start": "2027-03-24",
       "end": "2027-03-24",
       "location": "Clemson University, Clemson, South Carolina; room to be announced",
       "category": "elsewhere",
       "description": "4–6 p.m. The organizer has replaced the earlier April 24 listing with March 24 and announced Xihong Lin as the speaker. This joint regional statistics event is hosted at Clemson; the talk topic, room, and attendance details are still to be announced.",
-      "verified": "2026-12-13"
+      "verified": "2026-12-20"
     },
     {
       "id": "gatech-robotics-industry-2026",
@@ -1394,7 +1408,7 @@
       "location": "KSU Center, Room 400, Kennesaw",
       "category": "student",
       "description": "An optional working and mentorship session runs February 18, 1–3 p.m.; the healthcare AI competition is February 19. Undergraduate and graduate students from Georgia institutions can join in teams of three or four or register individually. Projects address patient outcomes, healthcare operations, and health equity; prior experience is not required.",
-      "verified": "2026-12-13",
+      "verified": "2026-12-20",
       "deadlines": [
         {
           "label": "Individual registration",
@@ -1415,19 +1429,24 @@
       "location": "Hybrid; Emory Rollins School of Public Health, Atlanta; on-site room to be announced",
       "category": "research",
       "description": "10 a.m.–6 p.m. Eastern. Applied epidemiology and R-based data analysis through lectures, case studies, and computer exercises. Topics include biostatistics, surveillance, study design, screening, sampling, and communicating results. Consult the organizer for the detailed teaching schedule and registration arrangements.",
-      "verified": "2026-12-13"
+      "verified": "2026-12-20"
     },
     {
       "id": "gsurc-2027",
       "title": "Georgia State Undergraduate Research Conference (GSURC) 2027",
       "url": "https://curci.gsu.edu/gsurc/",
-      "start": "",
-      "end": "",
+      "start": "2027-04-15",
+      "end": "2027-04-15",
       "location": "Student Center East, Georgia State University, Atlanta",
       "category": "student",
-      "description": "An interdisciplinary venue for undergraduate research, including statistical and data-science projects. GSU has announced the week of April 12, 2027, but has not confirmed the conference day or submission deadlines. The programme is expected in late March.",
-      "verified": "2026-12-13",
-      "date_note": "Dates to be announced (week of April 12, 2027)"
+      "description": "Undergraduates from any discipline can present research, including statistics and data science projects. Submissions open January 19. Presentation sessions run from 9:30 a.m. to 3:30 p.m., followed by the awards ceremony at 3:45 p.m.",
+      "verified": "2026-12-20",
+      "deadlines": [
+        {
+          "label": "Project submissions",
+          "date": "2027-02-19"
+        }
+      ]
     },
     {
       "id": "gatech-woody-zhu-2026",
@@ -1449,18 +1468,502 @@
       "location": "Emory Rollins School of Public Health, Atlanta; broadcast to CNR 3001 and via Zoom",
       "category": "seminar",
       "description": "9–10 a.m. Eastern. Part of the centre’s AI and machine-learning series for tuberculosis research. Eustache Paramithiotis (CellCarta Biosciences) discusses host protein biomarkers of new tuberculosis infection and individual disease progression. The official listing provides a flyer and calendar download.",
-      "verified": "2026-12-13"
+      "verified": "2026-12-20"
     },
     {
       "id": "gsu-ai-teaching-learning-2027",
       "title": "Georgia State Conference on AI, Teaching and Learning",
-      "url": "https://provost.gsu.edu/news/newsletter/newsletter-cy-2026-in-review/",
+      "url": "https://cetloe.gsu.edu/aiconference/",
       "start": "2027-04-30",
       "end": "2027-04-30",
       "location": "Georgia State University, Clarkston Campus; room to be announced",
       "category": "research",
-      "description": "GSU’s inaugural faculty conference on using AI in instruction, course design, assessment, and student engagement while maintaining academic rigour and integrity. The provost has confirmed the date and campus; the detailed programme, registration arrangements, and proposal deadlines are still to be announced.",
-      "verified": "2026-12-13"
+      "description": "GSU faculty, staff and graduate students can share research and classroom experience on assessment, course design and responsible use of AI. The [call for proposals](https://gsuconferenceaitl2027.dryfta.com/call-for-proposals) includes workshops, posters, panels and short presentations.",
+      "verified": "2026-12-20",
+      "deadlines": [
+        {
+          "label": "Session and poster proposals",
+          "date": "2027-02-01"
+        }
+      ]
+    },
+    {
+      "id": "gatech-ideas-generative-ai-2027",
+      "title": "Georgia Tech IDEaS — Hands-on introduction to generative AI",
+      "url": "https://ideas.gatech.edu/workforce_training",
+      "start": "2027-01-20",
+      "end": "2027-01-21",
+      "location": "Georgia Tech, Atlanta, room to be announced",
+      "category": "research",
+      "description": "10 a.m.–3 p.m. The same two workshops run on both days. Georgia Tech participants can bring a laptop to explore language models, retrieval from documents, data analysis and visualisation.",
+      "verified": "2026-12-20"
+    },
+    {
+      "id": "gatech-ml-dutta-2027",
+      "title": "Georgia Tech Machine Learning Seminar — Sanghamitra Dutta",
+      "url": "https://robotics.gatech.edu/node/289",
+      "start": "2027-01-20",
+      "end": "2027-01-20",
+      "location": "Georgia Tech, CODA ninth-floor atrium, Atlanta, and online",
+      "category": "seminar",
+      "description": "Noon–1 p.m. Sanghamitra Dutta (University of Maryland) will speak in the [spring series](https://robotics.gatech.edu/events). Topic to be announced. Visitors should request building access at least two business days ahead.",
+      "verified": "2026-12-20"
+    },
+    {
+      "id": "gatech-ideas-nexus-2027",
+      "title": "Georgia Tech IDEaS — Unlocking Nexus",
+      "url": "https://robotics.gatech.edu/node/291",
+      "start": "2027-01-26",
+      "end": "2027-01-26",
+      "location": "Georgia Tech, Pettit Microelectronics Building, Rooms 102 A and B, Atlanta, and online",
+      "category": "research",
+      "description": "1–4 p.m. This session for the Georgia Tech community shows how to request computing time on the Nexus AI supercomputer through NSF ACCESS and explain a project’s computing needs.",
+      "verified": "2026-12-20"
+    },
+    {
+      "id": "gatech-irim-hanna-2027",
+      "title": "Georgia Tech IRIM seminar — Josiah Hanna",
+      "url": "https://robotics.gatech.edu/node/285",
+      "start": "2027-01-27",
+      "end": "2027-01-27",
+      "location": "Georgia Tech, Klaus 1116 East and West, Atlanta",
+      "category": "seminar",
+      "description": "12:15–1:15 p.m. Josiah Hanna (University of Wisconsin–Madison) studies how robots and software agents learn to make decisions. The [series calendar](https://robotics.gatech.edu/events) lists the speaker. Talk title to be announced.",
+      "verified": "2026-12-20"
+    },
+    {
+      "id": "uga-ai-research-2027",
+      "title": "UGA Libraries — Research Tools for AI",
+      "url": "https://www.libs.uga.edu/events/research-tools-ai",
+      "start": "2027-01-27",
+      "end": "2027-01-27",
+      "location": "University of Georgia, Main Library, Room 300, Athens",
+      "category": "research",
+      "description": "Noon–1 p.m. Explore how AI tools find information and how to use the AI features in research databases and search engines responsibly.",
+      "verified": "2026-12-20"
+    },
+    {
+      "id": "uga-ai-state-of-play-2027",
+      "title": "UGA AI State of Play Faculty Workshop",
+      "url": "https://calendar.uga.edu/event/ai-state-of-play-faculty-workshop",
+      "start": "2027-01-29",
+      "end": "2027-01-29",
+      "location": "University of Georgia, Sanford and Barbara Orkin Hall, D207, Athens",
+      "category": "seminar",
+      "description": "Noon–1 p.m. Chris Cornwell leads a faculty discussion on current AI capabilities for the Ivester Institute for Business Analytics and Insights. Advance registration is requested.",
+      "verified": "2026-12-20"
+    },
+    {
+      "id": "gatech-ml-daume-2027",
+      "title": "Georgia Tech Machine Learning Seminar — Hal Daumé III",
+      "url": "https://robotics.gatech.edu/node/288",
+      "start": "2027-02-03",
+      "end": "2027-02-03",
+      "location": "Georgia Tech, CODA ninth-floor atrium, Atlanta, and online",
+      "category": "seminar",
+      "description": "Noon–1 p.m. Hal Daumé III (University of Maryland) will speak in the [spring series](https://robotics.gatech.edu/events). Topic to be announced. Visitors should request building access at least two business days ahead.",
+      "verified": "2026-12-20"
+    },
+    {
+      "id": "gatech-atkinson-2027",
+      "title": "Georgia Tech Biological Sciences — Elizabeth Atkinson",
+      "url": "https://biosciences.gatech.edu/events/school-biological-sciences-spring-2027-seminar-series-presents-dr-elizabeth-atkinson",
+      "start": "2027-02-04",
+      "end": "2027-02-04",
+      "location": "Georgia Tech, Atlanta, CHOA EBB 1005",
+      "category": "seminar",
+      "description": "11 a.m.–noon. Elizabeth Atkinson discusses how local ancestry and relatedness affect genome-wide association studies, including simulation studies and the Tractor-Mix mixed model.",
+      "verified": "2026-12-20"
+    },
+    {
+      "id": "gatech-csip-seulgi-kim-2027",
+      "title": "Georgia Tech CSIP — Seulgi Kim on vision–language models",
+      "url": "https://csip.ece.gatech.edu/spring-2027/seulgi-kim/",
+      "start": "2027-02-04",
+      "end": "2027-02-04",
+      "location": "Georgia Tech, Centergy One, CSIP Library, Room 5126, Atlanta",
+      "category": "seminar",
+      "description": "3–4 p.m. How can we tell when a model relies too little on its visual or textual input? Seulgi Kim presents methods for identifying and adjusting how the model uses each source of information.",
+      "verified": "2026-12-20"
+    },
+    {
+      "id": "uga-r-intro-2027",
+      "title": "UGA Libraries — Working with Data in R: Getting Started",
+      "url": "https://libraries.uga.edu/events/working-data-r-getting-started",
+      "start": "2027-02-04",
+      "end": "2027-02-04",
+      "location": "University of Georgia, Main Library, Room 300, Athens",
+      "category": "research",
+      "description": "4–5 p.m. Get started in RStudio. No previous R experience is needed. Install R and RStudio before attending.",
+      "verified": "2026-12-20"
+    },
+    {
+      "id": "uga-ai-evidence-2027",
+      "title": "UGA Libraries — AI and Evidence Synthesis",
+      "url": "https://calendar.uga.edu/event/ai-and-evidence-synthesis-8881",
+      "start": "2027-02-05",
+      "end": "2027-02-05",
+      "location": "University of Georgia, Main Library, Room 300, Athens",
+      "category": "research",
+      "description": "10–11 a.m. Explore where automation can help with systematic reviews and how to report AI use transparently. Bring a laptop for the exercises.",
+      "verified": "2026-12-20"
+    },
+    {
+      "id": "uga-python-wrangling-athens-2027",
+      "title": "UGA Libraries — Data Wrangling with Python (in person)",
+      "url": "https://libraries.uga.edu/events/data-wrangling-python-0",
+      "start": "2027-02-09",
+      "end": "2027-02-09",
+      "location": "University of Georgia, Main Library, Room 300, Athens",
+      "category": "research",
+      "description": "Noon–1 p.m. Use pandas to read CSV files, filter and merge datasets, and calculate summaries by group. Basic Python skills are required.",
+      "verified": "2026-12-20"
+    },
+    {
+      "id": "gatech-csip-milind-nakul-2027",
+      "title": "Georgia Tech CSIP — Milind Nakul",
+      "url": "https://csip.ece.gatech.edu/spring-2027/milind-nakul/",
+      "start": "2027-02-11",
+      "end": "2027-02-11",
+      "location": "Georgia Tech, Centergy One, CSIP Library, Room 5126, Atlanta",
+      "category": "seminar",
+      "description": "3–4 p.m. Ashwin Pananjady and Vidya Muthukumar host this [signal processing seminar](https://csip.ece.gatech.edu/spring-2027/). Talk title to be announced.",
+      "verified": "2026-12-20"
+    },
+    {
+      "id": "uga-python-wrangling-online-2027",
+      "title": "UGA Libraries — Data Wrangling with Python (online)",
+      "url": "https://libraries.uga.edu/events/data-wrangling-python-1",
+      "start": "2027-02-11",
+      "end": "2027-02-11",
+      "location": "Online via UGA Libraries",
+      "category": "research",
+      "description": "Noon–1 p.m. Use pandas to read CSV files, filter and merge datasets, and calculate summaries by group. Basic Python skills are required.",
+      "verified": "2026-12-20"
+    },
+    {
+      "id": "uga-ai-datasets-2027",
+      "title": "UGA Libraries — Finding public datasets with AI",
+      "url": "https://libraries.uga.edu/events/search-spreadsheet-using-google-gemini-pro-find-public-datasets-hybrid-seminar-0",
+      "start": "2027-02-11",
+      "end": "2027-02-11",
+      "location": "University of Georgia, Main Library, AI & Data Studio, Athens, and online",
+      "category": "seminar",
+      "description": "3–4 p.m. Find public datasets with Gemini Pro and trace the results back to their sources.",
+      "verified": "2026-12-20"
+    },
+    {
+      "id": "georgia-ctsa-berd-2027",
+      "title": "Georgia CTSA BERD Research Forum — Validating AI in Biomedicine",
+      "url": "https://georgiactsa.org/research/berd/research-forum/2027-forum.html",
+      "start": "2027-02-12",
+      "end": "2027-02-12",
+      "location": "Emory University, Atlanta, room to be announced",
+      "category": "research",
+      "description": "9 a.m.–3 p.m. Peter Song (University of Michigan) gives the keynote at this biostatistics, epidemiology and research design forum. Researchers from Emory, Georgia Tech, UGA and Morehouse School of Medicine will discuss how to assess AI in biomedical research.",
+      "verified": "2026-12-20"
+    },
+    {
+      "id": "gatech-gscs-2027",
+      "title": "Georgia Scientific Computing Symposium",
+      "url": "https://cse.gatech.edu/GSCS2027",
+      "start": "2027-02-13",
+      "end": "2027-02-13",
+      "location": "Georgia Tech, George Tower, West Lobby, 55 5th Street, Atlanta",
+      "category": "research",
+      "description": "Researchers across Georgia share computational methods and applications. Students and postdoctoral fellows are especially encouraged to present posters and introduce them in a 30-second talk. Registration is free.",
+      "verified": "2026-12-20",
+      "deadlines": [
+        {
+          "label": "Registration and poster sign-up",
+          "date": "2027-01-30"
+        }
+      ]
+    },
+    {
+      "id": "gatech-ml-rhee-2027",
+      "title": "Georgia Tech Machine Learning Seminar — Chang-Han Rhee",
+      "url": "https://robotics.gatech.edu/node/287",
+      "start": "2027-02-17",
+      "end": "2027-02-17",
+      "location": "Georgia Tech, CODA ninth-floor atrium, Atlanta, and online",
+      "category": "seminar",
+      "description": "Noon–1 p.m. Chang-Han Rhee (Northwestern University) will speak in the [spring series](https://robotics.gatech.edu/events). Topic to be announced. Visitors should request building access at least two business days ahead.",
+      "verified": "2026-12-20"
+    },
+    {
+      "id": "uga-r-tidyverse-2027",
+      "title": "UGA Libraries — Working with Data in R: Data Wrangling Using the Tidyverse",
+      "url": "https://libraries.uga.edu/events/working-data-r-data-wrangling-using-tidyverse",
+      "start": "2027-02-18",
+      "end": "2027-02-18",
+      "location": "University of Georgia, Main Library, Room 300, Athens",
+      "category": "research",
+      "description": "4–5 p.m. Use dplyr to filter, sort and summarise data. Newcomers are welcome.",
+      "verified": "2026-12-20"
+    },
+    {
+      "id": "secure-ai-atlanta-2027",
+      "title": "Secure AI Summit Atlanta",
+      "url": "https://www.kodiconnect.com/event/secure-ai-summit-atlanta",
+      "start": "2027-02-24",
+      "end": "2027-02-24",
+      "location": "The Westin Buckhead Atlanta, Buckhead Ballroom",
+      "category": "industry",
+      "description": "7:30 a.m.–7 p.m. An invitation-only meeting for senior technology, security and data leaders on managing risks in enterprise AI systems. The organizer reviews requests to attend.",
+      "verified": "2026-12-20"
+    },
+    {
+      "id": "uga-ai-primary-2027",
+      "title": "UGA Libraries — AI and Primary Sources",
+      "url": "https://libraries.uga.edu/events/ai-and-primary-sources-0",
+      "start": "2027-02-24",
+      "end": "2027-02-24",
+      "location": "University of Georgia, Main Library, AI & Data Studio, Athens",
+      "category": "research",
+      "description": "3–4 p.m. Explore AI-assisted searches for historical sources and government documents, then evaluate the results against the original material.",
+      "verified": "2026-12-20"
+    },
+    {
+      "id": "gatech-ml-vayanos-2027",
+      "title": "Georgia Tech Machine Learning Seminar — Phebe Vayanos",
+      "url": "https://robotics.gatech.edu/node/295",
+      "start": "2027-03-03",
+      "end": "2027-03-03",
+      "location": "Georgia Tech, CODA ninth-floor atrium, Atlanta, and online",
+      "category": "seminar",
+      "description": "Noon–1 p.m. Phebe Vayanos (University of Southern California) will speak in the [spring series](https://robotics.gatech.edu/events). Topic to be announced. Visitors should request building access at least two business days ahead.",
+      "verified": "2026-12-20"
+    },
+    {
+      "id": "uga-r-graphs-2027",
+      "title": "UGA Libraries — Working with Data in R: The Basics of Graph Building",
+      "url": "https://libraries.uga.edu/events/working-data-r-basics-graph-building",
+      "start": "2027-03-04",
+      "end": "2027-03-04",
+      "location": "University of Georgia, Main Library, Room 300, Athens",
+      "category": "research",
+      "description": "4–5 p.m. Build plots in ggplot2 with points, bars and lines.",
+      "verified": "2026-12-20"
+    },
+    {
+      "id": "gatech-ai-education-2027",
+      "title": "Navigating Teaching and Research in the Era of AI",
+      "url": "https://www.scheller.gatech.edu/events/navigating-teaching-and-research-in-the-era-of-ai-symposium/index.html",
+      "start": "2027-03-05",
+      "end": "2027-03-05",
+      "location": "Georgia Tech, Scheller Tower, Room 312, Atlanta, and online",
+      "category": "research",
+      "description": "8:30 a.m.–4:15 p.m. A symposium on designing courses and assessments with AI and preparing students for changes in the workplace.",
+      "verified": "2026-12-20",
+      "deadlines": [
+        {
+          "label": "In-person and online registration (close of business)",
+          "date": "2027-02-22"
+        }
+      ]
+    },
+    {
+      "id": "georgia-ctsa-southeast-2027",
+      "title": "Southeast Regional Clinical & Translational Science Conference",
+      "url": "https://georgiactsa.org/research/cmdts/statewide-conference/2027.html",
+      "start": "2027-03-10",
+      "end": "2027-03-12",
+      "location": "Callaway Resort & Gardens, Pine Mountain, Georgia",
+      "category": "research",
+      "description": "The conference includes a three-day datathon on applying AI and machine learning to health data. Participants need conference registration and a separate datathon application. Check the coding experience and training requirements before applying.",
+      "verified": "2026-12-20",
+      "deadlines": [
+        {
+          "label": "Hotel group rate",
+          "date": "2027-01-29"
+        }
+      ]
+    },
+    {
+      "id": "uga-python-visualization-2027",
+      "title": "UGA Libraries — Data Visualization with Python",
+      "url": "https://libraries.uga.edu/events/data-visualization-python",
+      "start": "2027-03-16",
+      "end": "2027-03-16",
+      "location": "Online via UGA Libraries",
+      "category": "research",
+      "description": "1–2 p.m. Use Seaborn to compare groups and identify outliers with box plots and scatter plots. Basic Python and pandas knowledge is assumed.",
+      "verified": "2026-12-20"
+    },
+    {
+      "id": "gatech-irim-li-2027",
+      "title": "Georgia Tech IRIM seminar — Jiachen Li",
+      "url": "https://robotics.gatech.edu/node/282",
+      "start": "2027-03-17",
+      "end": "2027-03-17",
+      "location": "Georgia Tech, Klaus 1116 East and West, Atlanta",
+      "category": "seminar",
+      "description": "12:15–1:15 p.m. Jiachen Li (Georgia Tech) studies safe robot learning and interactions between humans and autonomous systems. The [series calendar](https://robotics.gatech.edu/events) lists the speaker. Talk title to be announced.",
+      "verified": "2026-12-20"
+    },
+    {
+      "id": "uga-r-ggplot2-2027",
+      "title": "UGA Libraries — Working with Data in R: Customizing Graphs with ggplot2",
+      "url": "https://libraries.uga.edu/events/working-data-r-customizing-graphs-ggplot2",
+      "start": "2027-03-18",
+      "end": "2027-03-18",
+      "location": "University of Georgia, Main Library, Room 300, Athens",
+      "category": "research",
+      "description": "4–5 p.m. Refine the appearance of ggplot2 figures. Participants should know how to build a basic plot.",
+      "verified": "2026-12-20"
+    },
+    {
+      "id": "gatech-ai-finance-2027",
+      "title": "Georgia Tech AI and the Future of Finance Conference",
+      "url": "https://www.scheller.gatech.edu/events/ai-future-of-finance-conference/index.html",
+      "start": "2027-03-22",
+      "end": "2027-03-23",
+      "location": "Atlanta, venue to be announced",
+      "category": "research",
+      "description": "Georgia Tech’s Scheller College of Business brings researchers and practitioners together to discuss AI in asset management, prediction markets, security and privacy.",
+      "verified": "2026-12-20"
+    },
+    {
+      "id": "gatech-ml-pereira-2027",
+      "title": "Georgia Tech Machine Learning Seminar — João P. Pereira",
+      "url": "https://robotics.gatech.edu/node/294",
+      "start": "2027-03-24",
+      "end": "2027-03-24",
+      "location": "Georgia Tech, CODA ninth-floor atrium, Atlanta, and online",
+      "category": "seminar",
+      "description": "Noon–1 p.m. João P. Pereira (University of Georgia) will speak in the [spring series](https://robotics.gatech.edu/events). Topic to be announced. Visitors should request building access at least two business days ahead.",
+      "verified": "2026-12-20"
+    },
+    {
+      "id": "optimized-ai-2027",
+      "title": "Optimized AI Conference",
+      "url": "https://oaiconference.com/",
+      "start": "2027-03-31",
+      "end": "2027-04-01",
+      "location": "Cobb Galleria Centre, Atlanta",
+      "category": "industry",
+      "description": "Talks and workshops on evaluating AI systems, coordinating multiple agents and deploying retrieval-augmented generation. The [call for speakers](https://oaiconference.com/call-for-proposals) covers both engineering and research applications.",
+      "verified": "2026-12-20",
+      "deadlines": [
+        {
+          "label": "Early registration",
+          "date": "2027-01-31"
+        },
+        {
+          "label": "Speaker proposals (11:59 p.m. Eastern)",
+          "date": "2027-02-28"
+        }
+      ]
+    },
+    {
+      "id": "uga-accessible-charts-2027",
+      "title": "UGA Libraries — Digitally Accessible Data Visualizations",
+      "url": "https://libraries.uga.edu/events/digitally-accessible-data-visualizations",
+      "start": "2027-04-02",
+      "end": "2027-04-02",
+      "location": "Online via UGA Libraries",
+      "category": "research",
+      "description": "10–11 a.m. Learn to describe graphs in text and use labels, patterns and colour contrast so more readers can interpret them. The examples use Python. No coding experience is required.",
+      "verified": "2026-12-20"
+    },
+    {
+      "id": "gatech-ml-mazumdar-2027",
+      "title": "Georgia Tech Machine Learning Seminar — Eric Mazumdar",
+      "url": "https://robotics.gatech.edu/node/293",
+      "start": "2027-04-07",
+      "end": "2027-04-07",
+      "location": "Georgia Tech, CODA ninth-floor atrium, Atlanta, and online",
+      "category": "seminar",
+      "description": "Noon–1 p.m. Eric Mazumdar (California Institute of Technology) will speak in the [spring series](https://robotics.gatech.edu/events). Topic to be announced. Visitors should request building access at least two business days ahead.",
+      "verified": "2026-12-20"
+    },
+    {
+      "id": "amia-amplify-2027",
+      "title": "AMIA Amplify Informatics Conference",
+      "url": "https://amia.org/education-events/2027-amplify-informatics-conference",
+      "start": "2027-04-12",
+      "end": "2027-04-15",
+      "location": "Hyatt Regency Atlanta",
+      "category": "research",
+      "description": "Sessions connect translational bioinformatics, clinical research and health data science. See the [registration rates](https://amia.org/education-events/2027-amplify-informatics-conference/registration) for students and trainees and the [conference hotel details](https://amia.org/education-events/2027-amplify-informatics-conference/venue).",
+      "verified": "2026-12-20",
+      "deadlines": [
+        {
+          "label": "Early registration",
+          "date": "2027-02-09"
+        },
+        {
+          "label": "Advance registration",
+          "date": "2027-03-09"
+        },
+        {
+          "label": "Conference hotel rate",
+          "date": "2027-03-19"
+        }
+      ]
+    },
+    {
+      "id": "gatech-ml-shetty-2027",
+      "title": "Georgia Tech Machine Learning Seminar — Abhishek Shetty",
+      "url": "https://robotics.gatech.edu/node/292",
+      "start": "2027-04-21",
+      "end": "2027-04-21",
+      "location": "Georgia Tech, CODA ninth-floor atrium, Atlanta, and online",
+      "category": "seminar",
+      "description": "Noon–1 p.m. Abhishek Shetty (Georgia Tech) will speak in the [spring series](https://robotics.gatech.edu/events). Topic to be announced. Visitors should request building access at least two business days ahead.",
+      "verified": "2026-12-20"
+    },
+    {
+      "id": "ai-growth-atlanta-2027",
+      "title": "AI Growth Summit Atlanta — local meetup",
+      "url": "https://founderpath.com/ai-growth-summit/events/atlanta",
+      "start": "2027-04-28",
+      "end": "2027-04-28",
+      "location": "Atlanta Tech Village, Buckhead, Atlanta",
+      "category": "industry",
+      "description": "6–9 p.m. A local evening meetup for AI founders and developers in the Southeast. This gathering is separate from the national summit.",
+      "verified": "2026-12-20"
+    },
+    {
+      "id": "uga-analytics-capabilities-2027",
+      "title": "Developing Data Analytics Capabilities Conference",
+      "url": "https://cviog.uga.edu/data-technology/data-conference.html",
+      "start": "2027-05-12",
+      "end": "2027-05-13",
+      "location": "University of Georgia Center for Continuing Education & Hotel, Athens",
+      "category": "research",
+      "description": "State and local government teams share ways to analyse and present public data. Optional workshops on May 11 cover Census data in R, dashboards, data workflows and troubleshooting AI responses.",
+      "verified": "2026-12-20",
+      "deadlines": [
+        {
+          "label": "Early rate (register before this date)",
+          "date": "2027-03-31"
+        }
+      ]
+    },
+    {
+      "id": "leaders-in-ai-atlanta-2027",
+      "title": "Leaders in AI Summit Atlanta",
+      "url": "https://www.leadersinaisummit.com/atlanta",
+      "start": "2027-05-18",
+      "end": "2027-05-19",
+      "location": "Downtown Atlanta, venue to be announced",
+      "category": "industry",
+      "description": "A workshop on May 18 precedes the main summit on May 19. Sessions cover monitoring AI systems, evaluating outcomes and governing their use in organisations. Attendance is by application.",
+      "verified": "2026-12-20"
+    },
+    {
+      "id": "ksu-dht-summit-2027",
+      "title": "Kennesaw State Digital Healthcare Transformations Summit",
+      "url": "https://campus.kennesaw.edu/colleges-departments/coles/events/hmi-hackathon/",
+      "start": "",
+      "end": "",
+      "location": "Marietta Country Club, Georgia",
+      "category": "industry",
+      "description": "KSU lists this healthcare informatics summit alongside its HMI Hackathon. The event page and [sponsorship brochure](https://campus.kennesaw.edu/colleges-departments/coles/events/hmi-hackathon/docs/hmi-hackathon-sponsor.pdf) give different April dates. Please wait for KSU to confirm the day.",
+      "verified": "2026-12-20",
+      "date_note": "Dates to be announced"
     }
   ]
 }
