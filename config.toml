@@ -454,7 +454,7 @@ name = "Advanced Statistical Inference"
 link = "https://chikuang.github.io/teaching/stat_inference"
 
 [[params.teaching]]
-year = "2027 Spring (Tentative)"
+year = "2027 Spring"
 status = "upcoming"
 [[params.teaching.course]]
 name = "STAT 8310 Bayesian Data Analysis"
