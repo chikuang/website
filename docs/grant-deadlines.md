@@ -23,62 +23,31 @@ the corresponding output. The widget recomputes upcoming dates on page load,
 once per minute while visible, and when returning to the page. It does not search
 for new calls or automatically import catalog changes from the private app.
 
-Only announced faculty deadlines are included. Rolling programs, unannounced
-cycles, student-only awards, and calls requiring an unmet earlier application
-stage are excluded. Amazon's Fall 2026 tracks are grouped because a PI can
-submit one proposal per call period. Eligibility still depends on each call.
+Keep the widget and the entire public catalogue within the same non-sensitive
+academic scope. Exclude biological, medical, military, surveillance, weapons,
+offensive security, cryptanalysis and other sensitive calls, including past
+rounds, related links and tags. Check the full record before publishing.
+Remove obsolete mirrored scripts containing excluded records when replacing
+the build. Keep unrelated website files intact.
 
-The December 20 review puts Microsoft AI Economy Institute (December 31,
-6 pm Pacific), the PCORI methods LOI (January 6, 5 pm Eastern) and GSU Cycle 2
-(January 13, 11:59 pm, zone to confirm) first. Mozilla’s December 17 LOI is
-closed. Its invited March stage is not a new opportunity.
+Only announced faculty deadlines are included. Exclude rolling or unannounced
+cycles, student-only awards, calls with unmet earlier requirements, and
+opportunities with unconfirmed host or appointment conditions.
 
-Use one PCORI slot for the four research calls sharing the PI and dual-PI
-submission limit. Multiple LOIs across these calls disqualify all of them.
-The Georgia CF pilot requires a January 25 LOI. GSU is among its six eligible
-institutions. The February 5 NIH slot links the NLM bioinformatics call and
-the separate parent R01. Do not submit overlapping work. The RWE prize has
-separate US cash-prize rules. The Emory pilot requires a center scientist.
-The extended January 7 NSTC deadline is for a Taiwan host following campus
-review. Neither a host nor eligibility for an individual prize is assumed.
-Keep unconfirmed routes in the directory.
+The December 28 review puts Microsoft AI Economy Institute (December 31,
+6 pm Pacific), GSU Cycle 2 (January 13, 11:59 pm, zone to confirm) and NSF
+Major Research Instrumentation (January 29, 5 pm at the submitting institution)
+first. For MRI the January 4–29 window requires shared instrumentation and
+institutional support. No earlier letter of intent is required.
 
-NSF MRI (January 29, 5 pm Eastern), NOAA CPO ML (February 9, 11:59 pm Pacific), NIH
-R21 (February 16, new applications) and CAREER remain queued. MRI's January 4–29
-window is explicitly announced in NSF 27-500, without organisational proposal
-limits or an earlier LOI. A shared instrument, institutional operating commitment
-and routing are required. NOAA expressly permits full proposals without the
-optional November LOI; Earth-system or hazard-resilience scope and institutional
-registrations still matter. The December 17 regional update checked the GSU Cycle 2
-notice and added Round 31 of Affordable Learning Georgia and the Georgia Sea Grant
-pre-proposal to the queue. The GSU and Sea Grant notices list hours without a
-zone. Keep date-only expiry at the end of the local day until confirmed.
-The Georgia CTSA pilot excludes GSU as lead. Georgia CORE needs two institutions
-and the full announcement is pending. Canadian visitor nominations depend on
-a qualified host. Keep these conditional routes in the regional list.
+NOAA's February 9 climate prediction call allows full proposals without the
+optional November letter. Affordable Learning Georgia Round 31, Georgia Sea
+Grant coastal forecasting and NSF CAREER follow. Keep the Georgia pre-proposal
+and GSU deadlines date-only until their zones are confirmed.
 
-Simons Travel Support is excluded until mathematics-department, tenure and
-other-funding restrictions are confirmed. Simons Scientific Software requires a
-newly created faculty position. GADRC's January 10 invited full application cannot
-replace its closed required LOI. NSTC recruitment requires a Taiwan host and
-substantial approved leave. Kimi's December 8 first cohort is closed; applicant-region eligibility and the
-cutoff time/zone remain unconfirmed. It is excluded here. OpenAI academic access and Rosalind have no fixed deadline;
-NSF–NSERC collaboration needs programme confirmation and a Canadian LOI at least
-eight weeks before the planned full submission, so none is a dated widget item.
-
-The December 13 catalogue review marks the G7 Mitacs AI mobility stream closed,
-records myresearchcloud’s open 2027 intake and Claude scientist-plan field capacity
-limits, and adds rolling Simons Targeted Grants and a short AMD evaluation trial.
-These have no confirmed fixed faculty deadlines and are excluded from the widget.
-
-Student awards, rolling compute, and monthly/quarterly review batches are excluded.
-NSF Future CoRe uses review targets rather than hard deadlines. Nebius PhD confirms
-January 15 and one advisor letter, but degree-stage/internship differences still
-need clarification. IBM Goldstine is for eligible recent PhDs; NSTC–DAAD and the
-Canada master's route have their own student eligibility. The separately announced
-2027 AI Datasets and AI Infrastructure Hubs records preserve their closed 2026
-rounds and do not displace nearer dates. NSERC Alliance International closed
-November 25; no 2027 intake date has been announced.
+The two February 1 IMS travel awards are for specific career stages and
+meetings. Keep these in the directory, alongside the Maximize ACCESS compute
+window, student fellowships, conditional host routes and rolling compute.
 
 For each record:
 
@@ -98,7 +67,9 @@ It never fabricates replacement deadlines just to fill three rows.
 
 Run `node tests/grant-deadlines.cjs` for cutoff, ordering, and date-zone checks.
 Build into a temporary directory with `hugo --destination /absolute/temp/path`.
-Publish relevant generated pages plus `css/grant-deadlines.css` and
+Publish the generated widget wherever Home is embedded (root, Publication,
+Software, Teaching, Group and Resource). Preserve other content on each page.
+When changed, also publish `css/grant-deadlines.css` and
 `js/grant-deadlines.js`; preserve the separately maintained courses and CV files.
 
 The original transparent mascot was generated with the built-in image generation

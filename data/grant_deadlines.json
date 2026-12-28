@@ -1,5 +1,5 @@
 {
-  "reviewed": "2026-12-20",
+  "reviewed": "2026-12-28",
   "app_url": "https://chikuang.github.io/grant-radar/",
   "deadlines": [
     {
@@ -15,26 +15,6 @@
         {
           "label": "Microsoft call",
           "url": "https://www.microsoft.com/en-us/research/group/aiei/aiei-open-call-4/"
-        }
-      ]
-    },
-    {
-      "id": "pcori-methods-2027",
-      "title": "PCORI Improving Methods · LOI",
-      "agency": "PCORI",
-      "date": "2027-01-06",
-      "timezone": "America/New_York",
-      "expires_at": "2027-01-06T22:00:00Z",
-      "timing": "5 pm Eastern · one LOI per PI or dual PI",
-      "note": "Up to $750,000 in direct costs over three years for patient-centered methods, including AI and study design. Choose one submission across Methods, BPS, PLACER and focused calls. Multiple LOIs disqualify all submissions. The May 4 stage is invitation only.",
-      "sources": [
-        {
-          "label": "Methods call",
-          "url": "https://www.pcori.org/funding-opportunities/announcement/improving-methods-conducting-patient-centered-comparative-clinical-effectiveness-research-pcori-funding-announcement-cycle-1-2027"
-        },
-        {
-          "label": "Submission limits (PDF)",
-          "url": "https://www.pcori.org/sites/default/files/PCORI-2027-Cycle-1-Methods-PFA.pdf"
         }
       ]
     },
@@ -60,26 +40,6 @@
       ]
     },
     {
-      "id": "georgia-cf-pilot-2027",
-      "title": "Georgia Cystic Fibrosis Pilot · LOI",
-      "agency": "Georgia CF",
-      "date": "2027-01-25",
-      "timezone": "America/New_York",
-      "expires_at": "2027-01-26T04:59:00Z",
-      "timing": "11:59 pm Eastern · required letter of intent",
-      "note": "Independent GSU faculty can apply. Confirm career stage, prior funding, center resources and disease fit. Up to $50,000 per year for two years. Full proposals by invitation.",
-      "sources": [
-        {
-          "label": "Georgia CF call (PDF)",
-          "url": "https://georgiactsa.org/_includes/documents/sections/news/gacf-p30-pilot-rfa-2027-2029-cycle.pdf"
-        },
-        {
-          "label": "Georgia CTSA notice",
-          "url": "https://georgiactsa.org/news-events/eroundup/2026/121826/index.html"
-        }
-      ]
-    },
-    {
       "id": "nsf-mri-2027",
       "title": "NSF Major Research Instrumentation",
       "agency": "NSF MRI",
@@ -96,26 +56,6 @@
       ]
     },
     {
-      "id": "nih-nlm-bioinformatics-2027",
-      "title": "NIH Bioinformatics and Computational Biology",
-      "agency": "NIH NLM",
-      "date": "2027-02-05",
-      "timezone": "America/New_York",
-      "expires_at": "2027-02-05T22:00:00Z",
-      "timing": "5 pm Eastern · new R01 applications",
-      "note": "Up to $250,000 in direct costs per year for four years. Innovative biomedical methods and software. Confirm institutional routing and avoid overlapping applications to the parent R01.",
-      "sources": [
-        {
-          "label": "NLM call",
-          "url": "https://files.simpler.grants.gov/opportunities/ca108e77-69f6-4d3a-9723-a1353076a4ad/attachments/1882a2af-b08d-49bf-8edd-08ac7ad5facd/PAR-26-040-Full-Announcement.html"
-        },
-        {
-          "label": "Parent R01",
-          "url": "https://grants.nih.gov/grants/guide/pa-files/PA-25-301.html"
-        }
-      ]
-    },
-    {
       "id": "noaa-cpo-ml-2027",
       "title": "NOAA Machine Learning for Earth Systems",
       "agency": "NOAA Climate Program Office",
@@ -128,22 +68,6 @@
         {
           "label": "Official NOAA funding opportunity",
           "url": "https://simpler.grants.gov/opportunity/df29db0f-809b-40ad-9cbe-c7954b9e5cfd"
-        }
-      ]
-    },
-    {
-      "id": "nih-r21-feb-2027",
-      "title": "NIH Exploratory / Developmental Research",
-      "agency": "NIH R21",
-      "date": "2027-02-16",
-      "timezone": "America/New_York",
-      "expires_at": "2027-02-16T22:00:00Z",
-      "timing": "5 pm Eastern · new applications",
-      "note": "Biomedical research; participating institute and GSU internal routing required.",
-      "sources": [
-        {
-          "label": "NIH call",
-          "url": "https://grants.nih.gov/grants/guide/pa-files/PA-25-304.html"
         }
       ]
     },
