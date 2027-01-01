@@ -208,6 +208,7 @@ authors = "Xinyu Wang, Yixuan Li, Hanwei Wu, Qincheng Lu, **Chi-Kuang Yeh**, Xia
 dest = "Preprint"
 arxiv_link = "https://arxiv.org/abs/2608.04193"
 submission_key = "wang2026patients-like-me"
+RG_link = "https://www.researchgate.net/publication/411717330_Patients-like-me_A_Variational_LM--GNN_Framework_for_Explainable_Clinical_Prediction"
 
 [[params.publications.paper]]
 name = """AURA: adaptive uncertainty-aware refinement for LLM-as-a-judge auditing"""
