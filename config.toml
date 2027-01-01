@@ -234,6 +234,7 @@ dest  = "Preprint"
 code_link = "https://github.com/aimalrehman92/ragR"
 arxiv_link = "https://arxiv.org/abs/2604.23515"
 submission_key = "aimal:rag"
+RG_link = "https://www.researchgate.net/publication/404248169_ragR_Retrieval-Augmented_Generation_and_RAG_Assessment_in_R"
 
 [[params.publications.paper]]
 name = """Single and multi-objective optimal designs for group testing experiments with a focus on screening for an infectious disease"""
