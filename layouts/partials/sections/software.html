@@ -23,7 +23,7 @@
 					{{ $software.desc | markdownify }}
 				</div>
 				<div class="entry-meta">
-					<span class="collaborators">{{ $software.authors | markdownify }}</span>
+					<span class="collaborators">{{ partial "author-list.html" $software.authors }}</span>
 				</div>
 			</li>
 {{ end }}

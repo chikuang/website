@@ -52,7 +52,7 @@
 				</span>
 {{ end }}
 {{ with $publication.authors }}
-					<span class="collaborators publication-authors">{{ . | markdownify }}</span>
+					<span class="collaborators publication-authors">{{ partial "author-list.html" . }}</span>
 {{ end }}
 				</div>{{ if and (eq $publications.year "Preprint") $.Site.Params.show_submission_venues $publication.submission_key }}
   {{- with index (hugo.Data.submission_venues_private | default dict) $publication.submission_key }}

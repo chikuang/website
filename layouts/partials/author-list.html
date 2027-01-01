@@ -1,0 +1,3 @@
+{{- /* After Markdown renders bold names, wrap only single-star authors at a list boundary. */ -}}
+{{- $student := `(^|, | &amp; )(\*[^*,&<\s]+(?: [^*,&<\s]+)*)` -}}
+{{- . | markdownify | replaceRE $student `${1}<span class="student-author">${2}</span>` | safeHTML -}}

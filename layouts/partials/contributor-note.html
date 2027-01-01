@@ -1,1 +1,11 @@
-{{- with .text }}<p class="contributor-note"><em>{{ if $.markdown }}{{ . | markdownify }}{{ else }}{{ . }}{{ end }}</em></p>{{ end -}}
+{{- with .text -}}
+<p class="contributor-note"><em>
+  {{- if $.markdown -}}
+    {{ . | markdownify }}
+  {{- else if hasPrefix . "* " -}}
+    <span class="student-author">*</span>{{ strings.TrimPrefix "*" . }}
+  {{- else -}}
+    {{ . }}
+  {{- end -}}
+</em></p>
+{{- end -}}
