@@ -168,6 +168,20 @@ text= """
 [[params.publications]]
 year = "Preprint"
 [[params.publications.paper]]
+name = "An Empirical Study of Hybrid Retrieval Gains under Conformal Filtering"
+authors = "*Muhammad Aimal Rehman & **Chi-Kuang Yeh**"
+dest = "Preprint"
+code_link = "https://github.com/aimalrehman92/hybrid-conformal-rag"
+arxiv_link = "https://arxiv.org/abs/2612.49484"
+
+[[params.publications.paper]]
+name = "What Top-10 Checks Miss: Calibrating Retriever Upgrades Across Context Budgets"
+authors = "*Muhammad Aimal Rehman & **Chi-Kuang Yeh**"
+dest = "Preprint"
+code_link = "https://github.com/aimalrehman92/calibrated-retriever-upgrades"
+arxiv_link = "https://arxiv.org/abs/2612.49490"
+
+[[params.publications.paper]]
 name = "Adaptive retrieval, selective answers: evaluating conformal factuality in agentic RAG"
 authors = "*Muhammad Aimal Rehman & **Chi-Kuang Yeh**"
 dest = "Preprint"
@@ -567,7 +581,7 @@ name = "Muhammad Aimal Rehman"
 scholar_link = "https://scholar.google.com/citations?hl=en&user=dCnZvNkAAAAJ"
 last_name = "Rehman"
 position = "Applied Statistics (Thesis track)"
-description = "Aimal is working on uncertainty quantification for retrieval-augmented generation (RAG), including conformal factuality control for multi-hop and agentic RAG, see [[![Project](/images/paper-note.svg) ragR]](https://arxiv.org/abs/2604.23515 \"ragR: Retrieval-Augmented Generation and RAG assessment in R\"), [[![Project](/images/paper-note.svg) Multi-Hop RAG]](https://arxiv.org/abs/2609.38222 \"Conformal factuality control for multi-hop retrieval-augmented generation\"), [[![Project](/images/paper-note.svg) Agentic RAG]](https://arxiv.org/abs/2610.34872 \"Adaptive retrieval, selective answers: evaluating conformal factuality in agentic RAG\"), [[![Software](/images/software-coder.svg?v=2) ragR]](https://cran.r-project.org/web/packages/ragR/index.html \"ragR software\")"
+description = "Aimal is working on conformal prediction for retrieval-augmented generation (RAG), including factuality control, hybrid retrieval and retriever evaluation across context budgets. [[![Project](/images/paper-note.svg) ragR]](https://arxiv.org/abs/2604.23515 \"ragR: Retrieval-Augmented Generation and RAG assessment in R\"), [[![Project](/images/paper-note.svg) Multi-Hop RAG]](https://arxiv.org/abs/2609.38222 \"Conformal factuality control for multi-hop retrieval-augmented generation\"), [[![Project](/images/paper-note.svg) Agentic RAG]](https://arxiv.org/abs/2610.34872 \"Adaptive retrieval, selective answers: evaluating conformal factuality in agentic RAG\"), [[![Project](/images/paper-note.svg) Hybrid Retrieval]](https://arxiv.org/abs/2612.49484 \"An Empirical Study of Hybrid Retrieval Gains under Conformal Filtering\"), [[![Project](/images/paper-note.svg) Retriever Upgrades]](https://arxiv.org/abs/2612.49490 \"What Top-10 Checks Miss: Calibrating Retriever Upgrades Across Context Budgets\"), [[![Software](/images/software-coder.svg?v=2) ragR]](https://cran.r-project.org/web/packages/ragR/index.html \"ragR software\")"
 link = "https://www.linkedin.com/in/aimalrehman/"
 github_link = "https://github.com/aimalrehman92/"
 [[params.group.member.activity]]
