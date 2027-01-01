@@ -644,7 +644,7 @@ name = "Zhili Lu (2026)"
 last_name = "Lu"
 position = "Applied Statistics"
 # LinkedIn experience verified 2026-12-02; current role began November 2026.
-position_after_graduation = "Service inventory planning systems analyst | testing at KLA"
+position_after_graduation = "service inventory planning systems analyst | testing at KLA"
 description = "Zhili worked on retrieval-augmented generation (RAG) problems, see [[![Project](/images/paper-note.svg) ragR]](https://arxiv.org/abs/2604.23515 \"ragR: Retrieval-Augmented Generation and RAG assessment in R\"), [[![Software](/images/software-coder.svg?v=2) ragR]](https://cran.r-project.org/web/packages/ragR/index.html \"ragR software\")"
 link = "https://www.linkedin.com/in/delorislu/"
 
