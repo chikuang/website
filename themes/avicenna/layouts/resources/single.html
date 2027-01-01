@@ -17,7 +17,7 @@
 				<p class="resource-subtitle">{{ . }}</p>
 				{{ end }}
 				{{ with .Date }}
-				<div class="resource-meta-date">{{ .Format "2006-01-02" }}</div>
+				<div class="resource-meta-date">{{ partial "resource-date.html" (dict "page" $ "showOriginal" true) }}</div>
 				{{ end }}
 
 				<style>

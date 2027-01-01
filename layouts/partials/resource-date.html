@@ -1,0 +1,9 @@
+{{- /* Event directories already show the date of their latest data review. */ -}}
+{{- $date := .page.Date.Format "2006-01-02" -}}
+{{- $modified := .page.Lastmod.Format "2006-01-02" -}}
+{{- if and (not .page.Params.event_directory) (gt $modified $date) -}}
+  {{- if .showOriginal -}}Published {{ $date }} · {{ end -}}
+  Updated {{ $modified }}
+{{- else -}}
+  {{ $date }}
+{{- end -}}

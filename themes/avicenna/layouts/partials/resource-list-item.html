@@ -1,7 +1,7 @@
 <li class="resource-list-item">
 	{{ if .Params.list_collapsed }}
 	<details class="resource-list-fold">
-		<summary>{{ .Title }}{{ with .Date }} <span class="resource-list-date">{{ .Format "2006-01-02" }}</span>{{ end }}</summary>
+		<summary>{{ .Title }}{{ with .Date }} <span class="resource-list-date">{{ partial "resource-date.html" (dict "page" $ "showOriginal" false) }}</span>{{ end }}</summary>
 		<div class="entry-description">
 			{{ with .Params.description }}<p>{{ . }}</p>{{ end }}
 			<a href="{{ .RelPermalink }}">View past events →</a>
@@ -10,7 +10,7 @@
 	{{ else }}
 	<div>
 		<a href="{{ .RelPermalink }}">{{ .Title }}</a>
-		{{ with .Date }}<span class="resource-list-date">{{ .Format "2006-01-02" }}</span>{{ end }}
+		{{ with .Date }}<span class="resource-list-date">{{ partial "resource-date.html" (dict "page" $ "showOriginal" false) }}</span>{{ end }}
 	</div>
 	<div class="entry-description">
 		{{ with .Params.description }}{{ . }}{{ end }}

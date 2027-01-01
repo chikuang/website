@@ -1,6 +1,7 @@
 ---
 title: "RAG systems: evidence, evaluation, and uncertainty"
 date: "2026-09-26"
+lastmod: "2027-01-01"
 description: "An illustrated introduction to retrieval-augmented generation, with a practical document example, evaluation metrics, and uncertainty quantification in R."
 slug: "rag_system"
 tags: ["RAG", "uncertainty quantification", "tutorial"]
@@ -33,7 +34,7 @@ output:
 #resource-body .rag-illustration figcaption { margin-top: 0.5rem; font-size: 0.9em; line-height: 1.5; }
 #resource-body .illustration-credit { display: block; margin-top: 0.2rem; font-size: 0.85em; opacity: 0.75; }
 </style>
-<p><strong>A useful research assistant should show where its answer comes from—and recognize when the available evidence is not enough.</strong> Retrieval-augmented generation (<strong>RAG</strong>) connects a language model to an external collection of documents. Instead of answering only from information encoded in its parameters, the model receives retrieved passages as context for its response. Lewis et al. introduced a prominent framework combining a neural retriever with a generative model. <a href="#ref-rag">[1]</a></p>
+<p><strong>A useful research assistant should show where its answer comes from—and recognize when the available evidence is not enough.</strong> Retrieval-augmented generation (<strong>RAG</strong>) connects a language model to an external collection of documents. Instead of answering only from information encoded in its parameters, the model receives retrieved passages as context for its response. The original RAG framework paired a neural retriever with a generative model. <a href="#ref-rag">[1]</a></p>
 <p>This article explains the workflow through a small document example, then connects RAG to evaluation, human annotation, and uncertainty quantification.</p>
 <div id="why-rag-matters" class="section level1">
 <h1>1. Why RAG matters</h1>
@@ -377,14 +378,14 @@ Read the six-step plan
 <div id="references-and-further-reading" class="section level1">
 <h1>References and further reading</h1>
 <ol style="list-style-type: decimal">
-<li><a id="ref-rag"></a> Lewis, P., Perez, E., Piktus, A. et al. (2020). <a href="https://arxiv.org/abs/2005.11401">Retrieval-augmented generation for knowledge-intensive NLP tasks</a>. <em>NeurIPS 2020</em>.</li>
-<li><a id="ref-dpr"></a> Karpukhin, V., Oguz, B., Min, S. et al. (2020). <a href="https://aclanthology.org/2020.emnlp-main.550/">Dense passage retrieval for open-domain question answering</a>. <em>EMNLP</em>, 6769–6781.</li>
-<li><a id="ref-context"></a> Liu, N. F., Lin, K., Hewitt, J. et al. (2023 preprint). <a href="https://arxiv.org/abs/2307.03172">Lost in the middle: How language models use long contexts</a>. arXiv:2307.03172.</li>
-<li><a id="ref-alce"></a> Gao, T., Yen, H., Yu, J. &amp; Chen, D. (2023). <a href="https://aclanthology.org/2023.emnlp-main.398/">Enabling large language models to generate text with citations</a>. <em>EMNLP</em>, 6465–6488.</li>
-<li><a id="ref-ragas"></a> Es, S., James, J., Espinosa Anke, L. &amp; Schockaert, S. (2024). <a href="https://aclanthology.org/2024.eacl-demo.16/">RAGAs: Automated evaluation of retrieval augmented generation</a>. <em>EACL: System Demonstrations</em>, 150–158.</li>
-<li><a id="ref-conformal"></a> Angelopoulos, A. N. &amp; Bates, S. (2021; revised 2022). <a href="https://arxiv.org/abs/2107.07511">A gentle introduction to conformal prediction and distribution-free uncertainty quantification</a>. arXiv:2107.07511.</li>
-<li><a id="ref-clm"></a> Quach, V., Fisch, A., Schuster, T. et al. (2024). <a href="https://arxiv.org/abs/2306.10193">Conformal language modeling</a>. <em>ICLR 2024</em>.</li>
-<li><a id="ref-selfrag"></a> Asai, A., Wu, Z., Wang, Y., Sil, A. &amp; Hajishirzi, H. (2024). <a href="https://openreview.net/forum?id=hSyW5go0v8">Self-RAG: Learning to retrieve, generate, and critique through self-reflection</a>. <em>ICLR 2024</em>.</li>
+<li><a id="ref-rag"></a> Lewis, P., Perez, E., Piktus, A., Petroni, F., Karpukhin, V., Goyal, N., Küttler, H., Lewis, M., Yih, W.-t., Rocktäschel, T., Riedel, S. &amp; Kiela, D. (2020). <a href="https://proceedings.neurips.cc/paper/2020/hash/6b493230205f780e1bc26945df7481e5-Abstract.html">Retrieval-augmented generation for knowledge-intensive NLP tasks</a>. <em>Advances in Neural Information Processing Systems</em>, <strong>33</strong>, 9459–9474.</li>
+<li><a id="ref-dpr"></a> Karpukhin, V., Oguz, B., Min, S., Lewis, P., Wu, L., Edunov, S., Chen, D. &amp; Yih, W.-t. (2020). <a href="https://aclanthology.org/2020.emnlp-main.550/">Dense passage retrieval for open-domain question answering</a>. <em>Proceedings of the 2020 Conference on Empirical Methods in Natural Language Processing</em> (EMNLP), 6769–6781.</li>
+<li><a id="ref-context"></a> Liu, N. F., Lin, K., Hewitt, J., Paranjape, A., Bevilacqua, M., Petroni, F. &amp; Liang, P. (2024). <a href="https://aclanthology.org/2024.tacl-1.9/">Lost in the middle: How language models use long contexts</a>. <em>Transactions of the Association for Computational Linguistics</em>, <strong>12</strong>, 157–173.</li>
+<li><a id="ref-alce"></a> Gao, T., Yen, H., Yu, J. &amp; Chen, D. (2023). <a href="https://aclanthology.org/2023.emnlp-main.398/">Enabling large language models to generate text with citations</a>. <em>Proceedings of the 2023 Conference on Empirical Methods in Natural Language Processing</em> (EMNLP), 6465–6488.</li>
+<li><a id="ref-ragas"></a> Es, S., James, J., Espinosa Anke, L. &amp; Schockaert, S. (2024). <a href="https://aclanthology.org/2024.eacl-demo.16/">RAGAs: Automated evaluation of retrieval augmented generation</a>. <em>Proceedings of the 18th Conference of the European Chapter of the Association for Computational Linguistics: System Demonstrations</em> (EACL), 150–158.</li>
+<li><a id="ref-conformal"></a> Angelopoulos, A. N. &amp; Bates, S. (2023). <a href="https://doi.org/10.1561/2200000101">Conformal prediction: A gentle introduction</a>. <em>Foundations and Trends in Machine Learning</em>, <strong>16</strong>(4), 494–591.</li>
+<li><a id="ref-clm"></a> Quach, V., Fisch, A., Schuster, T., Yala, A., Sohn, J. H., Jaakkola, T. S. &amp; Barzilay, R. (2024). <a href="https://openreview.net/forum?id=pzUhfQ74c5">Conformal language modeling</a>. <em>International Conference on Learning Representations</em> (ICLR).</li>
+<li><a id="ref-selfrag"></a> Asai, A., Wu, Z., Wang, Y., Sil, A. &amp; Hajishirzi, H. (2024). <a href="https://openreview.net/forum?id=hSyW5go0v8">Self-RAG: Learning to retrieve, generate, and critique through self-reflection</a>. <em>International Conference on Learning Representations</em> (ICLR).</li>
 </ol>
 </div>
 <div id="notes-and-reproducibility" class="section level1">
