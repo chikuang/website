@@ -17,7 +17,7 @@
 {{- range $index, $key := .Site.Params.Social -}}
 				<a href="{{ $key.url }}" title="{{ $key.name }}">
 {{- if or (eq (lower $key.name) "researchgate") (eq (lower $key.icon) "researchgate") -}}
-					<img class="social-icon-img social-icon-researchgate" src="https://cdn.simpleicons.org/researchgate/0039A6" alt="ResearchGate" />
+					<span class="social-icon-researchgate" role="img" aria-label="ResearchGate">{{ (resources.Get "icons/researchgate.svg").Content | strings.TrimSpace | safeHTML }}</span>
 {{- else if or (eq (lower $key.name) "googlescholar") (eq (lower $key.name) "google scholar") (eq (lower $key.icon) "googlescholar") -}}
 					<svg class="social-icon-svg social-icon-scholar" viewBox="0 0 24 24" aria-label="Google Scholar" role="img">
 						<path d="M22 10l-10-5-10 5 10 5 10-5z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
